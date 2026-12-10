@@ -1,0 +1,41 @@
+{
+  "auroc_peak_bm25": 0.964,
+  "operating_points": [
+    {
+      "rule": "Prompt Only (tau=0)",
+      "tau": 0.0,
+      "oos_tpr_pct": 50.0,
+      "in_scope_fpr_pct": 7.1
+    },
+    {
+      "rule": "Prompt OR PeakBM25 < 5.0",
+      "tau": 5.0,
+      "oos_tpr_pct": 60.0,
+      "in_scope_fpr_pct": 7.1
+    },
+    {
+      "rule": "Prompt OR PeakBM25 < 6.0",
+      "tau": 6.0,
+      "oos_tpr_pct": 60.0,
+      "in_scope_fpr_pct": 7.1
+    },
+    {
+      "rule": "Prompt OR PeakBM25 < 8.0",
+      "tau": 8.0,
+      "oos_tpr_pct": 60.0,
+      "in_scope_fpr_pct": 7.1
+    },
+    {
+      "rule": "Prompt OR PeakBM25 < 10.0",
+      "tau": 10.0,
+      "oos_tpr_pct": 70.0,
+      "in_scope_fpr_pct": 7.1
+    },
+    {
+      "rule": "Prompt OR PeakBM25 < 12.5",
+      "tau": 12.5,
+      "oos_tpr_pct": 100.0,
+      "in_scope_fpr_pct": 14.3
+    }
+  ]
+}

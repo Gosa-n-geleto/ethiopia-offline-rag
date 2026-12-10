@@ -1,0 +1,70 @@
+[
+  {
+    "question": "Calculate the pH of a 0.10 M solution of acetic acid (CH3COOH) with Ka = 1.8 x 10^-5.",
+    "status": "ANSWERED",
+    "route": "Formula (alpha=0.8)",
+    "confidence": 1.947,
+    "latency_ms": 1.37,
+    "citations": [
+      {
+        "chunk_id": "u1_p33_c44",
+        "unit": 1,
+        "book_page": 25,
+        "section": "Unit 1",
+        "excerpt": "Name of the Acid Formula Ka Acetic acid CH3COOH 1.8 × 10–5 Ascorbic acid C6H8O6 8.0 × 10–5 Benzoic Acid C6H5COOH 6.5 × 10–5 Formic acid HCOOH 1.7 × 10–4 Hydrocy..."
+      },
+      {
+        "chunk_id": "u1_p35_c48",
+        "unit": 1,
+        "book_page": 27,
+        "section": "Unit 1",
+        "excerpt": "equilibrium, we have [HF ] = (0.50 − 0.018)M = 0.48 M F −  = H O+  = 0.018 M    3  and the pH of the solution is pH = −log(0.018) =1.74 How good is this..."
+      },
+      {
+        "chunk_id": "u1_p36_c50",
+        "unit": 1,
+        "book_page": 28,
+        "section": "1.342 x 10−3",
+        "excerpt": "Substituting the concentration of CH3COOH , H3O+ and CH3COO−, in terms of x, gives: (x)(x) Ka = (0.100 − x) x2 1.8 x 10−=5 0.100 − x Since CH3COOH is a weak aci..."
+      }
+    ]
+  },
+  {
+    "question": "Explain the difference between a Bronsted-Lowry acid and a Lewis acid with examples.",
+    "status": "ANSWERED",
+    "route": "Conceptual (alpha=0.45)",
+    "confidence": 1.827,
+    "latency_ms": 0.74,
+    "citations": [
+      {
+        "chunk_id": "u1_p11_c1",
+        "unit": 1,
+        "book_page": 3,
+        "section": "1.1.1 Arrhenius Concept of Acids and Bases",
+        "excerpt": "At the end of this subunit, you will be able to: ) define acid by the Bronsted-Lowry concept ) give examples of Bronsted-Lowry acids ) define base by the Bronst..."
+      },
+      {
+        "chunk_id": "u1_p19_c16",
+        "unit": 1,
+        "book_page": 11,
+        "section": "1.1.3 Lewis Concept of Acids and Bases",
+        "excerpt": "- NH3(aq) + H 2O(l) NH4+(aq) + OH (aq) acid acid base base - H C2H3O2(aq) + H2O(aq) C2H3O2 (aq) + H3O+(aq) acid base base acid In the first case, water reacts a..."
+      },
+      {
+        "chunk_id": "u1_p59_c94",
+        "unit": 1,
+        "book_page": 51,
+        "section": "Unit 1",
+        "excerpt": "KEY TERMS Arrhenius acid-base concept Amphiprotic species Bronsted-Lowry concept of pH scale acid and bases percent ionization Conjugate acid and Hydroly..."
+      }
+    ]
+  },
+  {
+    "question": "Describe the addition polymerization mechanism used to manufacture polyethylene.",
+    "status": "ABSTAINED",
+    "confidence": 0.492,
+    "threshold": 0.94,
+    "latency_ms": 0.52,
+    "response": "[Abstained: confidence 0.49 < 0.94] Topic not covered in indexed textbook units (Units 1-2)."
+  }
+]

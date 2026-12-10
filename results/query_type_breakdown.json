@@ -1,0 +1,86 @@
+{
+  "formula_n": 18,
+  "concept_n": 15,
+  "breakdown": [
+    {
+      "category": "FORMULA/QUANTITATIVE (n=18)",
+      "system": "A: Raw + Std BM25",
+      "r1": 50.0,
+      "r3": 72.2,
+      "r5": 77.8,
+      "mrr": 0.613
+    },
+    {
+      "category": "FORMULA/QUANTITATIVE (n=18)",
+      "system": "B: Clean + Std BM25",
+      "r1": 44.4,
+      "r3": 66.7,
+      "r5": 77.8,
+      "mrr": 0.574
+    },
+    {
+      "category": "FORMULA/QUANTITATIVE (n=18)",
+      "system": "C: Flat Chem-BM25",
+      "r1": 55.6,
+      "r3": 61.1,
+      "r5": 77.8,
+      "mrr": 0.622
+    },
+    {
+      "category": "FORMULA/QUANTITATIVE (n=18)",
+      "system": "D: Section Chem-BM25",
+      "r1": 61.1,
+      "r3": 61.1,
+      "r5": 83.3,
+      "mrr": 0.664
+    },
+    {
+      "category": "FORMULA/QUANTITATIVE (n=18)",
+      "system": "E: Hybrid (Sec+LSA)",
+      "r1": 61.1,
+      "r3": 66.7,
+      "r5": 83.3,
+      "mrr": 0.669
+    },
+    {
+      "category": "CONCEPTUAL/DEFINITION (n=15)",
+      "system": "A: Raw + Std BM25",
+      "r1": 53.3,
+      "r3": 60.0,
+      "r5": 80.0,
+      "mrr": 0.613
+    },
+    {
+      "category": "CONCEPTUAL/DEFINITION (n=15)",
+      "system": "B: Clean + Std BM25",
+      "r1": 46.7,
+      "r3": 66.7,
+      "r5": 93.3,
+      "mrr": 0.601
+    },
+    {
+      "category": "CONCEPTUAL/DEFINITION (n=15)",
+      "system": "C: Flat Chem-BM25",
+      "r1": 40.0,
+      "r3": 80.0,
+      "r5": 93.3,
+      "mrr": 0.622
+    },
+    {
+      "category": "CONCEPTUAL/DEFINITION (n=15)",
+      "system": "D: Section Chem-BM25",
+      "r1": 40.0,
+      "r3": 80.0,
+      "r5": 93.3,
+      "mrr": 0.622
+    },
+    {
+      "category": "CONCEPTUAL/DEFINITION (n=15)",
+      "system": "E: Hybrid (Sec+LSA)",
+      "r1": 40.0,
+      "r3": 93.3,
+      "r5": 93.3,
+      "mrr": 0.633
+    }
+  ]
+}

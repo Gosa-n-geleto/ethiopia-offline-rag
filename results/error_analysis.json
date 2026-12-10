@@ -1,0 +1,470 @@
+{
+  "total_eval": 33,
+  "top3_misses": 16,
+  "cases": [
+    {
+      "qid": "u1_p19_q2",
+      "gold_pages": [
+        17,
+        18,
+        19
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 15,
+          "section": "Unit 1",
+          "score": 18.4,
+          "snippet": "2 4 4 2 4 acid, and HPO 2\u2212 is its conjugate base. NH accepts the proton lost by 4 3 the H PO \u2212.As a result, NH"
+        },
+        {
+          "pdf_page": 15,
+          "section": "Unit 1",
+          "score": 16.15,
+          "snippet": "Conjugate pair Acid + Base \u21cc Base + Acid Conjugate pair HF + H2O F- + H3O+ HCOOH + CN- HCOO- + HCN NH4+ + CO32"
+        },
+        {
+          "pdf_page": 23,
+          "section": "Unit 1",
+          "score": 13.53,
+          "snippet": "How do you calculate the concentration of H3O+ ions if the concentrations of OH- ions and Kw at 25\u00b0C are given"
+        }
+      ],
+      "question": "Write equations to show the amphiprotic behavior of a H PO \u2212 b. H O 2 4 2"
+    },
+    {
+      "qid": "u1_p19_q3",
+      "gold_pages": [
+        17,
+        18,
+        19
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 16,
+          "section": "Unit 1",
+          "score": 23.36,
+          "snippet": "1. Identify the Br\u00f8nsted-Lowry acids, bases, conjugate acids and conjugate bases in each of the following reac"
+        },
+        {
+          "pdf_page": 41,
+          "section": "0.10 M HCl ionizes completely to form 0.10 M H O+ and 0.10 M Cl\u2212",
+          "score": 19.51,
+          "snippet": "CH COOH (aq) + H O(l) \u2190 CH COO\u2212(aq) + H O+ (aq) 3 2 3 3 added The degree of ionization of acetic acid is decre"
+        },
+        {
+          "pdf_page": 60,
+          "section": "Unit 1",
+          "score": 16.07,
+          "snippet": "b. PO43\u2013 d. H3O+ 5. Which one of the following is not a conjugate acid\u2013base pair? a. NH3 and NH4+ c. NH3 and N"
+        }
+      ],
+      "question": "Predict the relative strengths of each of the following groups: a. OH \u2212,Cl\u2212, NO3\u2212, CH3COO\u2212, and NH3 b. HClO CH COOH , HNO3 and HCl 4 , 3"
+    },
+    {
+      "qid": "u1_p36_q2",
+      "gold_pages": [
+        34,
+        35,
+        36
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 33,
+          "section": "Unit 1",
+          "score": 25.76,
+          "snippet": "Name of the Acid Formula Ka Acetic acid CH3COOH 1.8 \u00d7 10\u20135 Ascorbic acid C6H8O6 8.0 \u00d7 10\u20135 Benzoic Acid C6H5CO"
+        },
+        {
+          "pdf_page": 51,
+          "section": "Unit 1",
+          "score": 23.45,
+          "snippet": "Example 1.10 1. What is the pH of a buffer prepared with 0.40 M CH3COOH and 0.20 M CH COO\u2212if the K of CH COOH "
+        },
+        {
+          "pdf_page": 33,
+          "section": "Unit 1",
+          "score": 22.61,
+          "snippet": "3 from the pH . log \uf8eeH O+ \uf8f9= \u2212 pH = \u22122.72 \uf8f0 3 \uf8fb \uf8eeH O+ \uf8f9=10\u22122.72 =1.9 x 10\u22123 M \uf8f0 3 \uf8fb Now we can solve the follo"
+        }
+      ],
+      "question": "Calculate the pH of a 0.10 M solution of acetic acid. Ka = 1.8 \u00d7 10-5"
+    },
+    {
+      "qid": "u1_p39_q1",
+      "gold_pages": [
+        37,
+        38,
+        39
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 40,
+          "section": "Unit 1",
+          "score": 83.27,
+          "snippet": "Activity 1.7 In Grade 11 Chemistry, you learned Le Chatelier\u2019s principle. Make a group and discuss the followi"
+        },
+        {
+          "pdf_page": 11,
+          "section": "1.1.1 Arrhenius Concept of Acids and Bases",
+          "score": 62.34,
+          "snippet": "At the end of this subunit, you will be able to: ) define acid by the Bronsted-Lowry concept ) give examples o"
+        },
+        {
+          "pdf_page": 46,
+          "section": "Unit 1",
+          "score": 52.82,
+          "snippet": "2. A buffer is made by mixing 0.060 M NH3 with 0.040 M NH4Cl. What is the pH of this buffer? K =1.8 x 10\u22125 b S"
+        }
+      ],
+      "question": "For a 0.040 M ammonia solution: a. Write a chemical equation that shows the ionization of ammonia in water. b. Calculate the equilibrium concentration of ammonia, ammonium ions and hydroxide ions, using the approximation method. Check whether the approximation is valid or not. c. If the approximation is invalid, use the quadratic formula to calculate the concentration of ammonia. d. Calculate the pOH and pH of the solution. 1.3 At the end of this subunit, you will be able to: ) define the common-ion effect ) explain the importance of the common-ion effect ) define buffer solution ) give some common examples of buffer systems ) explain the action of buffer solutions and its importance in chemical processes ) calculate the pH of a given buffer solution ) demonstrate the buffer action of CH3COOH / CH3COONa ."
+    },
+    {
+      "qid": "u1_p42_q1",
+      "gold_pages": [
+        40,
+        41,
+        42
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 51,
+          "section": "Unit 1",
+          "score": 19.22,
+          "snippet": "Example 1.10 1. What is the pH of a buffer prepared with 0.40 M CH3COOH and 0.20 M CH COO\u2212if the K of CH COOH "
+        },
+        {
+          "pdf_page": 43,
+          "section": "0.097 M CH3COONa",
+          "score": 17.64,
+          "snippet": "Initial pH of pH after addition of pH after addition 1.0 L sample 0.010 mol NaOH of 0.010 mol HCl Un buffered "
+        },
+        {
+          "pdf_page": 43,
+          "section": "0.097 M CH3COONa",
+          "score": 15.38,
+          "snippet": "A simple buffer solution can be prepared by adding comparable amounts of acetic acid (CH3COOH ) and sodium ace"
+        }
+      ],
+      "question": "Calculate the pH of a solution containing 0.20 M CH3COOH and 0.30 M CH3COONa"
+    },
+    {
+      "qid": "u1_p42_q2",
+      "gold_pages": [
+        40,
+        41,
+        42
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 51,
+          "section": "Unit 1",
+          "score": 16.5,
+          "snippet": "Example 1.10 1. What is the pH of a buffer prepared with 0.40 M CH3COOH and 0.20 M CH COO\u2212if the K of CH COOH "
+        },
+        {
+          "pdf_page": 125,
+          "section": "Unit 2",
+          "score": 12.83,
+          "snippet": "y In the anode (dilute) half-cell, Cu atoms in the electrode give up electrons and the resulting Cu2+ ions ent"
+        },
+        {
+          "pdf_page": 51,
+          "section": "Unit 1",
+          "score": 12.47,
+          "snippet": "other solvent). In acid\u2013base titrations, a few drops of the indicator solution are added to the solution being"
+        }
+      ],
+      "question": "What would be the pH of a 0.20 M CH3COOH solution if no salt were present?"
+    },
+    {
+      "qid": "u1_p46_q1",
+      "gold_pages": [
+        44,
+        45,
+        46
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 43,
+          "section": "0.097 M CH3COONa",
+          "score": 101.31,
+          "snippet": "Initial pH of pH after addition of pH after addition 1.0 L sample 0.010 mol NaOH of 0.010 mol HCl Un buffered "
+        },
+        {
+          "pdf_page": 53,
+          "section": "1.5.3 Acid\u2013Base Titrations",
+          "score": 93.96,
+          "snippet": "N1V1 = N2V2 Where N1and V1refer to the normality and volume of the acid solution, respectively, and N2 and V2 "
+        },
+        {
+          "pdf_page": 55,
+          "section": "Unit 1",
+          "score": 86.45,
+          "snippet": "Experiment 1.1 Acid-base Titration Objective: To find the normality of a given hydrochloric acid solution by t"
+        }
+      ],
+      "question": "Calculate the pH : a. of a buffer solution containing 0.1 M CH3COOH and a 0.1 M solution of CH3COONa . b. when 1.0 mL of 0.10 M HCl is added to 100 mL of the buffer in (a); c. when 1.0 mL of 0.10 M NaOH is added to 100 mL of the buffer in (a); d. of an unbuffered solution containing 1.8 \u00d7 10\u20135 HCl ; e. change of an unbuffered solution in (d) after adding i. 1.0 mL of 0.1 M NaOH to 100 mL of the solution, ii. 1.0 mL of 0.10 M HCl to 100 mL of the solution."
+    },
+    {
+      "qid": "u2_p82_q2",
+      "gold_pages": [
+        80,
+        81,
+        82
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 105,
+          "section": "Unit 2",
+          "score": 19.59,
+          "snippet": "A cell potential is a measure of the driving force of the cell reaction. This reaction occurs in the cell as s"
+        },
+        {
+          "pdf_page": 70,
+          "section": "Unit 2",
+          "score": 18.37,
+          "snippet": "Why do you balance chemical equations? In half-reaction method, the overall reaction is divided into two half-"
+        },
+        {
+          "pdf_page": 135,
+          "section": "Unit 2",
+          "score": 17.55,
+          "snippet": "that does work to drive a non-spontaneous reaction. ~ In both types of cells, two electrodes dip into electrol"
+        }
+      ],
+      "question": "What gases are liberated at the cathode and anode if concentrated hydrochloric acid is electrolyzed? Write the reduction half-reaction, oxidation half-reaction and the overall reaction."
+    },
+    {
+      "qid": "u2_p91_q1",
+      "gold_pages": [
+        89,
+        90,
+        91
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 53,
+          "section": "1.5.3 Acid\u2013Base Titrations",
+          "score": 24.31,
+          "snippet": "N1V1 = N2V2 Where N1and V1refer to the normality and volume of the acid solution, respectively, and N2 and V2 "
+        },
+        {
+          "pdf_page": 105,
+          "section": "Unit 2",
+          "score": 19.28,
+          "snippet": "of the HCl solution is 1M), the potential for the reduction of H + at 25\u00b0C is taken to be exactly zero: 2H + ("
+        },
+        {
+          "pdf_page": 105,
+          "section": "Unit 2",
+          "score": 17.21,
+          "snippet": "a single electrode, but if we arbitrarily set the potential value of a particular electrode at zero, we can us"
+        }
+      ],
+      "question": "Calculate the volume of H and O2 gases at 25\u00b0C and 1.00 atm that will 2 be collected at the cathode and anode, respectively, when an aqueous solution of Na2SO4 is electrolyzed for 2 hours with 10 amperes current."
+    },
+    {
+      "qid": "u2_p91_q2",
+      "gold_pages": [
+        89,
+        90,
+        91
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 87,
+          "section": "Unit 2",
+          "score": 18.43,
+          "snippet": "copper electrodes? The use of copper electrodes illustrates how copper is refined industrially. Replacing the "
+        },
+        {
+          "pdf_page": 93,
+          "section": "31.75 g / eq x 0.108 g",
+          "score": 16.52,
+          "snippet": "mass of hydrogen mass of copper = = equivalent mass of Hydrogen equivalent mass of copper mass of silver = equ"
+        },
+        {
+          "pdf_page": 87,
+          "section": "Unit 2",
+          "score": 16.04,
+          "snippet": "Hence, Cu at cathode and O2 at anode are produced by electrolysis of aqueous CuSO4 with inert electrodes. Sinc"
+        }
+      ],
+      "question": "Calculate the mass of copper and volume of oxygen (at 25\u00b0C and 760 mmHg) that would be produced by passing a current of 0.5 A through a CuSO4 solution between Pt electrodes for 3 hours."
+    },
+    {
+      "qid": "u2_p104_q1",
+      "gold_pages": [
+        102,
+        103,
+        104
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 107,
+          "section": "Unit 2",
+          "score": 23.09,
+          "snippet": "y When H2 is reduced, the reference half-cell is the cathode, and so oxidation occurs at the unknown half-cell"
+        },
+        {
+          "pdf_page": 109,
+          "section": "0.34 V = E0 \u2212 0",
+          "score": 22.78,
+          "snippet": "Figure 2.12: A cell consisting of a copper electrode and a hydrogen electrode The cell notation is Pt(s) | H ("
+        },
+        {
+          "pdf_page": 123,
+          "section": "Unit 2",
+          "score": 22.43,
+          "snippet": "1. In a test of a new reference electrode, a chemist constructs a voltaic cell / 2+ H / H + consisting of a Zn"
+        }
+      ],
+      "question": "Write the cell notation for a Galvanic cell consisting of an Al electrode placed in 1M Al(NO3)3 solution and a Ag electrode placed in a 1M AgNO3 solution."
+    },
+    {
+      "qid": "u2_p126_q1",
+      "gold_pages": [
+        124,
+        125,
+        126
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 131,
+          "section": "Unit 2",
+          "score": 34.95,
+          "snippet": "(Figure 2.17): Anodic region; Oxidation : Fe(s) \u2192 Fe2+ (aq) + 2e\u2212 Figure 2.17:Asmall area of the surface, show"
+        },
+        {
+          "pdf_page": 70,
+          "section": "Unit 2",
+          "score": 22.84,
+          "snippet": "y Charge is balanced by adding electrons (e\u2212) to the left side in the reduction half-reaction and to the right"
+        },
+        {
+          "pdf_page": 22,
+          "section": "Unit 1",
+          "score": 22.81,
+          "snippet": "1. Identify Lewis acids and Lewis bases in each of the following reactions. a. H+ + OH\u2212\uf083 H O 2 b. Cl\u2212 + BCl \uf083 "
+        }
+      ],
+      "question": "Predict whether the following reaction would proceed spontaneously as written at 298 K: Co(s) + Fe2+ (aq) \u2192 Co2+ (aq) + Fe(s) given that \uf8eeCo2+ \uf8f9 = 0.25M and \uf8eeFe2+ \uf8f9 = 0.94M \uf8f0 \uf8fb \uf8f0 \uf8fb"
+    },
+    {
+      "qid": "u2_p126_q2",
+      "gold_pages": [
+        124,
+        125,
+        126
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 110,
+          "section": "0.34 V = E \u2212 E",
+          "score": 160.47,
+          "snippet": "\u00be Anode(Oxidation): Zn(s) \u2192 Zn2+ (1M ) + 2e\u2212 \u00be Cathode(Reduction): Cu2+ (1M ) + 2e\u2212 \u2192 Cu(s) \u00be Overall Reactio:"
+        },
+        {
+          "pdf_page": 114,
+          "section": "Unit 2",
+          "score": 140.17,
+          "snippet": "Example 2.7 1. A galvanic cell consists of a Mg electrode in a 1.0 M Mg(NO ) solu- 3 2 tion and a Ag electrode"
+        },
+        {
+          "pdf_page": 122,
+          "section": "Unit 2",
+          "score": 133.13,
+          "snippet": "Example 2.10 1. Write the half cell and net cell reactions for the following cell, Zn | ZnSO4(aq) || CuSO4(aq)"
+        }
+      ],
+      "question": "A voltaic cell houses the reaction between aqueous bromine and zinc metal: Br2(s) + Zn(s) \u2192 Zn2+ (aq) + 2Br\u2212(aq) E0 =1.83 V cell Calculate E0 , given E0 = 0.76 V . bromine Zn The main difference between electrolytic and voltaic cell is summarized in the following table Table 2.4: Comparison of Galvanic Cell / Voltaic Cell and Electrolytic Cell Galvanic Cell / Voltaic Cell Electrolytic Cell Energy released by spontaneous redox Electrical energy is used to derive reaction is converted to Electrical energy non-spontaneous redox reaction. In these electrochemical cells, the anode Tese cells feature a positively charged is negatively charged and the cathode is anode and a negatively charged cathode. positively charged. Te electrons originate from the species Electrons originate from an external that undergoes oxidation. source (such as a battery). Oxidation half reaction Oxidation half reaction \u2192 + + \u2212 Z \u2212 \u2192 Z + e\u2212 Y Y e Reduction half reaction Reduction half reaction + \u2212 + + \u2212 \u2192 Z + e \u2192 Z Y e Y Overall reaction Overall reaction + + + \u2212 \u2192 + \u2206 > Y + Z + \u2192 Y + Z (\u2206G < 0) Y Z Y Z ( G 0)"
+    },
+    {
+      "qid": "u2_p130_q3",
+      "gold_pages": [
+        128,
+        129,
+        130
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 134,
+          "section": "Unit 2",
+          "score": 120.13,
+          "snippet": "other metals. For example, in stainless steel, an alloy of iron and chromium, a layer of chromium oxide forms "
+        },
+        {
+          "pdf_page": 131,
+          "section": "Unit 2",
+          "score": 98.76,
+          "snippet": "y Iron does not rust in dry air; moisture must be present. y Iron does not rust in air-free water; oxygen must"
+        },
+        {
+          "pdf_page": 134,
+          "section": "Unit 2",
+          "score": 95.57,
+          "snippet": "rubber or plastic spacers are placed between the metals to avoid this problem. Figure 2.18: The effect of Meta"
+        }
+      ],
+      "question": "a. What is the electrolyte in a dry cell? b. Write the half-reactions for the reducing and oxidizing agents in a dry cell. Corrosion of Metals What are the causes of corrosion? Corrosion is the term usually applied to the deterioration of metals by an electrochemical process.. Corrosion causes tens of billions of dollars of damage to cars, ships, buildings, and bridges each year. This natural process, which oxidizes metals to their oxides and sulfides, shares similarities with the operation of a voltaic cell. We focus on the corrosion of iron, but many other metals, such as copper and silver, also corrode. The Corrosion of Iron What is the economic disadvantage of iron corrosion? The most common and economically destructive form of corrosion is the rusting of iron. Iron rust is not a direct product of the reaction between iron and oxygen but arises through a complex electrochemical process. The important facts about iron"
+    },
+    {
+      "qid": "u2_p133_q2",
+      "gold_pages": [
+        131,
+        132,
+        133
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 100,
+          "section": "Unit 2",
+          "score": 12.07,
+          "snippet": ") compare and contrast electrolytic and Galvanic cells ) explain metallic corrosion in terms of redox reaction"
+        },
+        {
+          "pdf_page": 100,
+          "section": "Unit 2",
+          "score": 11.29,
+          "snippet": "After completing this subunit, you will be able to: ) define Voltaic cell and salt bridge ) define electrode p"
+        },
+        {
+          "pdf_page": 97,
+          "section": "Unit 2",
+          "score": 5.66,
+          "snippet": "Figure 2.7: Purification of Copper by Electrolysis Electroplating of Metals Electroplating is the process of p"
+        }
+      ],
+      "question": "Explain the negative effects of corrosion."
+    },
+    {
+      "qid": "u2_p133_q3",
+      "gold_pages": [
+        131,
+        132,
+        133
+      ],
+      "top3_retrieved": [
+        {
+          "pdf_page": 99,
+          "section": "Unit 2",
+          "score": 36.41,
+          "snippet": "Observations and analysis: 1. What are the purposes of electroplating? 2. Why is it important to polish the co"
+        },
+        {
+          "pdf_page": 100,
+          "section": "Unit 2",
+          "score": 34.76,
+          "snippet": ") compare and contrast electrolytic and Galvanic cells ) explain metallic corrosion in terms of redox reaction"
+        },
+        {
+          "pdf_page": 84,
+          "section": "Unit 2",
+          "score": 31.25,
+          "snippet": "Activity 2.5 Form a group, and discuss each of the following questions. After the discussion, share your ideas"
+        }
+      ],
+      "question": "Aluminum does not rust as iron does. Why? Protecting Against the Corrosion of Iron Activity 2.13 Form a group and discuss each of the following questions. After the discussion, share your ideas with the other groups."
+    }
+  ]
+}

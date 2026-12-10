@@ -1,0 +1,887 @@
+{
+  "per_subject": [
+    {
+      "subject": "chemistry",
+      "title": "Grade 12 Chemistry",
+      "pages": 298,
+      "units_found": 5,
+      "sections_found": 17,
+      "raw_chunks": 539,
+      "clean_chunks": 513,
+      "leaks_purged_raw": 1,
+      "leaks_purged_clean": 0,
+      "sup_repaired": 923,
+      "sub_repaired": 1156,
+      "total_script_repaired": 2079,
+      "raw_frag_pct": 51.99,
+      "clean_frag_pct": 4.7,
+      "exercise_blocks_stripped": 43,
+      "eval_questions_unit": 80,
+      "eval_questions_section": 40,
+      "repair_samples": [
+        {
+          "raw": "( CH 3 COOH , vinegar), citric acid ( H 3 C 6 H 5 O 7 , in citrus fruits), and phosphoric acid",
+          "clean": "(CH\u2083COOH , vinegar), citric acid ( H\u2083C\u2086H\u2085O\u2087 , in citrus fruits), and phosphoric acid",
+          "page": 10
+        },
+        {
+          "raw": "( H 3 PO 4 , a \ufb02avoring in carbonated beverages). Sodium hydroxide ( NaOH , drain",
+          "clean": "( H\u2083PO\u2084 , a \ufb02avoring in carbonated beverages). Sodium hydroxide (NaOH, drain",
+          "page": 10
+        },
+        {
+          "raw": "cleaner) and ammonia ( NH 3 , glass cleaner), are household bases.",
+          "clean": "cleaner) and ammonia ( NH\u2083 , glass cleaner), are household bases.",
+          "page": 10
+        },
+        {
+          "raw": ") calculate pH from [H + ] and [H + ] from pH",
+          "clean": ") calculatepH from [H\u207a] and [H\u207a] from pH",
+          "page": 11
+        },
+        {
+          "raw": ") calculate pOH from[OH - ] and [OH - ] from pOH.",
+          "clean": ") calculate pOH from[OH\u207b] and [OH\u207b] from pOH.",
+          "page": 11
+        }
+      ],
+      "build_s": 0.72,
+      "rss_mb": 214.0,
+      "unit_eval": {
+        "raw_bm25": {
+          "n": 80,
+          "r1": 86.2,
+          "r3": 92.5,
+          "r5": 93.8,
+          "mrr": 0.903,
+          "p50_ms": 0.58,
+          "p95_ms": 1.52
+        },
+        "eq_bm25": {
+          "n": 80,
+          "r1": 88.8,
+          "r3": 95.0,
+          "r5": 97.5,
+          "mrr": 0.92,
+          "p50_ms": 0.63,
+          "p95_ms": 1.88
+        },
+        "hybrid_rrf": {
+          "n": 80,
+          "r1": 88.8,
+          "r3": 92.5,
+          "r5": 95.0,
+          "mrr": 0.911,
+          "p50_ms": 1.41,
+          "p95_ms": 2.94
+        },
+        "unit_rrf_T008": {
+          "n": 80,
+          "r1": 85.0,
+          "r3": 91.2,
+          "r5": 91.2,
+          "mrr": 0.889,
+          "p50_ms": 1.6,
+          "p95_ms": 3.07
+        },
+        "unit_rrf_adapt": {
+          "n": 80,
+          "r1": 88.8,
+          "r3": 92.5,
+          "r5": 95.0,
+          "mrr": 0.911,
+          "p50_ms": 1.47,
+          "p95_ms": 3.58
+        }
+      },
+      "section_eval": {
+        "raw_bm25": {
+          "n": 40,
+          "r1": 77.5,
+          "r3": 85.0,
+          "r5": 92.5,
+          "mrr": 0.834,
+          "p50_ms": 0.58,
+          "p95_ms": 2.32
+        },
+        "eq_bm25": {
+          "n": 40,
+          "r1": 75.0,
+          "r3": 90.0,
+          "r5": 92.5,
+          "mrr": 0.817,
+          "p50_ms": 0.66,
+          "p95_ms": 1.92
+        },
+        "hybrid_rrf": {
+          "n": 40,
+          "r1": 67.5,
+          "r3": 77.5,
+          "r5": 85.0,
+          "mrr": 0.752,
+          "p50_ms": 1.73,
+          "p95_ms": 3.64
+        },
+        "unit_rrf_T008": {
+          "n": 40,
+          "r1": 67.5,
+          "r3": 75.0,
+          "r5": 80.0,
+          "mrr": 0.744,
+          "p50_ms": 1.94,
+          "p95_ms": 3.36
+        },
+        "unit_rrf_adapt": {
+          "n": 40,
+          "r1": 67.5,
+          "r3": 77.5,
+          "r5": 85.0,
+          "mrr": 0.752,
+          "p50_ms": 1.99,
+          "p95_ms": 4.36
+        }
+      }
+    },
+    {
+      "subject": "physics",
+      "title": "Grade 12 Physics",
+      "pages": 186,
+      "units_found": 5,
+      "sections_found": 25,
+      "raw_chunks": 430,
+      "clean_chunks": 437,
+      "leaks_purged_raw": 2,
+      "leaks_purged_clean": 2,
+      "sup_repaired": 329,
+      "sub_repaired": 78,
+      "total_script_repaired": 407,
+      "raw_frag_pct": 8.57,
+      "clean_frag_pct": 2.14,
+      "exercise_blocks_stripped": 25,
+      "eval_questions_unit": 80,
+      "eval_questions_section": 37,
+      "repair_samples": [
+        {
+          "raw": "always directed downward. It is the acceleration due to gravity (g)=9 . 8 m / s 2 .",
+          "clean": "always directed downward. It is the acceleration due to gravity (g)=9.8m/s\u00b2.",
+          "page": 31
+        },
+        {
+          "raw": "\u2206 y = v 0 y t + 1 g t 2 (2.3)",
+          "clean": "\u2206y=v0yt+ 1g t\u00b2 (2.3)",
+          "page": 32
+        },
+        {
+          "raw": "\u2206 y = 2 1 gt 2 snap one ball",
+          "clean": "\u2206y=\u2082\u00b9gt\u00b2 snap one ball",
+          "page": 33
+        },
+        {
+          "raw": "\u2206 x = v 0 x t landing location (R) .",
+          "clean": "\u2206x = v\u2080xt landing location(R).",
+          "page": 33
+        },
+        {
+          "raw": "R = v 0 x g balls. Explain your",
+          "clean": "R = v\u2070x g balls. Explain your",
+          "page": 33
+        }
+      ],
+      "build_s": 0.979,
+      "rss_mb": 125.4,
+      "unit_eval": {
+        "raw_bm25": {
+          "n": 80,
+          "r1": 95.0,
+          "r3": 98.8,
+          "r5": 98.8,
+          "mrr": 0.971,
+          "p50_ms": 2.4,
+          "p95_ms": 5.1
+        },
+        "eq_bm25": {
+          "n": 80,
+          "r1": 95.0,
+          "r3": 98.8,
+          "r5": 100.0,
+          "mrr": 0.971,
+          "p50_ms": 3.31,
+          "p95_ms": 8.56
+        },
+        "hybrid_rrf": {
+          "n": 80,
+          "r1": 96.2,
+          "r3": 98.8,
+          "r5": 98.8,
+          "mrr": 0.975,
+          "p50_ms": 5.84,
+          "p95_ms": 11.76
+        },
+        "unit_rrf_T008": {
+          "n": 80,
+          "r1": 96.2,
+          "r3": 98.8,
+          "r5": 100.0,
+          "mrr": 0.978,
+          "p50_ms": 4.75,
+          "p95_ms": 8.59
+        },
+        "unit_rrf_adapt": {
+          "n": 80,
+          "r1": 96.2,
+          "r3": 98.8,
+          "r5": 98.8,
+          "mrr": 0.975,
+          "p50_ms": 4.96,
+          "p95_ms": 8.0
+        }
+      },
+      "section_eval": {
+        "raw_bm25": {
+          "n": 37,
+          "r1": 70.3,
+          "r3": 91.9,
+          "r5": 100.0,
+          "mrr": 0.816,
+          "p50_ms": 3.15,
+          "p95_ms": 6.22
+        },
+        "eq_bm25": {
+          "n": 37,
+          "r1": 73.0,
+          "r3": 94.6,
+          "r5": 100.0,
+          "mrr": 0.832,
+          "p50_ms": 3.53,
+          "p95_ms": 6.23
+        },
+        "hybrid_rrf": {
+          "n": 37,
+          "r1": 73.0,
+          "r3": 91.9,
+          "r5": 97.3,
+          "mrr": 0.826,
+          "p50_ms": 5.36,
+          "p95_ms": 10.14
+        },
+        "unit_rrf_T008": {
+          "n": 37,
+          "r1": 73.0,
+          "r3": 91.9,
+          "r5": 97.3,
+          "mrr": 0.826,
+          "p50_ms": 5.36,
+          "p95_ms": 10.94
+        },
+        "unit_rrf_adapt": {
+          "n": 37,
+          "r1": 73.0,
+          "r3": 91.9,
+          "r5": 97.3,
+          "mrr": 0.826,
+          "p50_ms": 5.48,
+          "p95_ms": 9.78
+        }
+      }
+    },
+    {
+      "subject": "biology",
+      "title": "Grade 12 Biology",
+      "pages": 358,
+      "units_found": 6,
+      "sections_found": 29,
+      "raw_chunks": 778,
+      "clean_chunks": 760,
+      "leaks_purged_raw": 1,
+      "leaks_purged_clean": 0,
+      "sup_repaired": 11,
+      "sub_repaired": 8,
+      "total_script_repaired": 19,
+      "raw_frag_pct": 19.31,
+      "clean_frag_pct": 2.25,
+      "exercise_blocks_stripped": 8,
+      "eval_questions_unit": 74,
+      "eval_questions_section": 0,
+      "repair_samples": [
+        {
+          "raw": "biological research in which fragments \\S = 2",
+          "clean": "biological research inwhich fragments \\S=\u2082",
+          "page": 24
+        },
+        {
+          "raw": "\u2014 - | = 7 ava 1.8. Activity",
+          "clean": "\u2014\u207b | =\u2077 ava1.8. Activity",
+          "page": 28
+        },
+        {
+          "raw": "sheep micropipette ( $\u2014\u2014\u2014\u2014 4 |",
+          "clean": "sheep micropipette ($\u2014\u2014\u2014\u2014\u2074 |",
+          "page": 41
+        },
+        {
+          "raw": "1. Phosphorylation of : Hexokinase SS, =",
+          "clean": "1.Phosphorylationof :Hexokinase SS,\u207c",
+          "page": 145
+        },
+        {
+          "raw": "Prezygotic Barriers - Prevent fertilization calls to attract mates. Female frogs",
+          "clean": "Prezygotic Barriers\u208b Prevent fertilization calls to attract mates. Female frogs",
+          "page": 200
+        }
+      ],
+      "build_s": 0.913,
+      "rss_mb": 145.5,
+      "unit_eval": {
+        "raw_bm25": {
+          "n": 74,
+          "r1": 82.4,
+          "r3": 90.5,
+          "r5": 95.9,
+          "mrr": 0.875,
+          "p50_ms": 0.94,
+          "p95_ms": 2.31
+        },
+        "eq_bm25": {
+          "n": 74,
+          "r1": 83.8,
+          "r3": 90.5,
+          "r5": 94.6,
+          "mrr": 0.882,
+          "p50_ms": 0.96,
+          "p95_ms": 2.46
+        },
+        "hybrid_rrf": {
+          "n": 74,
+          "r1": 79.7,
+          "r3": 91.9,
+          "r5": 94.6,
+          "mrr": 0.863,
+          "p50_ms": 2.43,
+          "p95_ms": 4.41
+        },
+        "unit_rrf_T008": {
+          "n": 74,
+          "r1": 83.8,
+          "r3": 91.9,
+          "r5": 93.2,
+          "mrr": 0.884,
+          "p50_ms": 2.11,
+          "p95_ms": 4.32
+        },
+        "unit_rrf_adapt": {
+          "n": 74,
+          "r1": 79.7,
+          "r3": 91.9,
+          "r5": 94.6,
+          "mrr": 0.863,
+          "p50_ms": 2.31,
+          "p95_ms": 4.43
+        }
+      },
+      "section_eval": {
+        "raw_bm25": {
+          "n": 0,
+          "r1": 0.0,
+          "r3": 0.0,
+          "r5": 0.0,
+          "mrr": 0.0,
+          "p50_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "eq_bm25": {
+          "n": 0,
+          "r1": 0.0,
+          "r3": 0.0,
+          "r5": 0.0,
+          "mrr": 0.0,
+          "p50_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "hybrid_rrf": {
+          "n": 0,
+          "r1": 0.0,
+          "r3": 0.0,
+          "r5": 0.0,
+          "mrr": 0.0,
+          "p50_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "unit_rrf_T008": {
+          "n": 0,
+          "r1": 0.0,
+          "r3": 0.0,
+          "r5": 0.0,
+          "mrr": 0.0,
+          "p50_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "unit_rrf_adapt": {
+          "n": 0,
+          "r1": 0.0,
+          "r3": 0.0,
+          "r5": 0.0,
+          "mrr": 0.0,
+          "p50_ms": 0.0,
+          "p95_ms": 0.0
+        }
+      }
+    },
+    {
+      "subject": "mathematics",
+      "title": "Grade 12 Mathematics",
+      "pages": 386,
+      "units_found": 5,
+      "sections_found": 7,
+      "raw_chunks": 617,
+      "clean_chunks": 515,
+      "leaks_purged_raw": 67,
+      "leaks_purged_clean": 16,
+      "sup_repaired": 725,
+      "sub_repaired": 742,
+      "total_script_repaired": 1467,
+      "raw_frag_pct": 60.66,
+      "clean_frag_pct": 7.07,
+      "exercise_blocks_stripped": 136,
+      "eval_questions_unit": 80,
+      "eval_questions_section": 60,
+      "repair_samples": [
+        {
+          "raw": "( a ) a n \uf03d 2 n \uf02d 1 ( b ) a n \uf03d\uf02d \uf0e7 \uf0f7",
+          "clean": "(a) a\u2099 \uf03d 2n \uf02d1 (b) a\u2099 \uf03d\uf02d\uf0e7 \uf0f7",
+          "page": 12
+        },
+        {
+          "raw": "a 1 \uf03d 2(1) \uf02d\uf03d 1 1, a 2 \uf03d 2(2) \uf02d\uf03d 1 3, a 3 \uf03d 2(3) \uf02d\uf03d 1 5,",
+          "clean": "a\u2081 \uf03d 2(1) \uf02d\uf03d1 1, a\u2082 \uf03d 2(2) \uf02d\uf03d1 3, a\u2083 \uf03d 2(3) \uf02d\uf03d1 5,",
+          "page": 12
+        },
+        {
+          "raw": "a 4 \uf03d 2(4) \uf02d\uf03d 1 7, a 5 \uf03d 2(5) \uf02d\uf03d 1 9.",
+          "clean": "a\u2084 \uf03d 2(4) \uf02d\uf03d1 7, a\u2085 \uf03d 2(5) \uf02d\uf03d1 9.",
+          "page": 12
+        },
+        {
+          "raw": "a 1 \uf03d\uf02d \uf0e7 \uf0f7 \uf03d 1, a 2 \uf03d\uf02d \uf0e7 \uf0f7 \uf03d\uf02d , a 3 \uf03d\uf02d \uf0e7 \uf0f7 \uf03d , a 4 \uf03d\uf02d \uf0e7 \uf0f7 \uf03d\uf02d ,",
+          "clean": "a\u2081 \uf03d\uf02d\uf0e7 \uf0f7 \uf03d1, a\u2082 \uf03d\uf02d\uf0e7 \uf0f7 \uf03d\uf02d , a\u2083 \uf03d\uf02d\uf0e7 \uf0f7 \uf03d , a\u2084 \uf03d\uf02d\uf0e7 \uf0f7 \uf03d\uf02d ,",
+          "page": 12
+        },
+        {
+          "raw": "a 1 \uf03d \uf03d 1 , a 2 \uf03d , a 3 \uf03d , a 4 \uf03d , a 5 \uf03d .",
+          "clean": "a\u2081 \uf03d \uf03d1 , a\u2082 \uf03d , a\u2083 \uf03d , a\u2084 \uf03d , a\u2085 \uf03d .",
+          "page": 12
+        }
+      ],
+      "build_s": 0.553,
+      "rss_mb": 135.6,
+      "unit_eval": {
+        "raw_bm25": {
+          "n": 80,
+          "r1": 92.5,
+          "r3": 93.8,
+          "r5": 96.2,
+          "mrr": 0.942,
+          "p50_ms": 0.9,
+          "p95_ms": 2.01
+        },
+        "eq_bm25": {
+          "n": 80,
+          "r1": 87.5,
+          "r3": 95.0,
+          "r5": 97.5,
+          "mrr": 0.915,
+          "p50_ms": 0.89,
+          "p95_ms": 2.03
+        },
+        "hybrid_rrf": {
+          "n": 80,
+          "r1": 92.5,
+          "r3": 98.8,
+          "r5": 98.8,
+          "mrr": 0.951,
+          "p50_ms": 1.74,
+          "p95_ms": 3.34
+        },
+        "unit_rrf_T008": {
+          "n": 80,
+          "r1": 91.2,
+          "r3": 97.5,
+          "r5": 97.5,
+          "mrr": 0.942,
+          "p50_ms": 1.82,
+          "p95_ms": 3.32
+        },
+        "unit_rrf_adapt": {
+          "n": 80,
+          "r1": 92.5,
+          "r3": 98.8,
+          "r5": 98.8,
+          "mrr": 0.951,
+          "p50_ms": 1.8,
+          "p95_ms": 3.45
+        }
+      },
+      "section_eval": {
+        "raw_bm25": {
+          "n": 60,
+          "r1": 90.0,
+          "r3": 93.3,
+          "r5": 93.3,
+          "mrr": 0.925,
+          "p50_ms": 1.02,
+          "p95_ms": 2.16
+        },
+        "eq_bm25": {
+          "n": 60,
+          "r1": 81.7,
+          "r3": 93.3,
+          "r5": 98.3,
+          "mrr": 0.88,
+          "p50_ms": 0.87,
+          "p95_ms": 2.07
+        },
+        "hybrid_rrf": {
+          "n": 60,
+          "r1": 86.7,
+          "r3": 96.7,
+          "r5": 96.7,
+          "mrr": 0.908,
+          "p50_ms": 1.72,
+          "p95_ms": 3.41
+        },
+        "unit_rrf_T008": {
+          "n": 60,
+          "r1": 85.0,
+          "r3": 95.0,
+          "r5": 95.0,
+          "mrr": 0.896,
+          "p50_ms": 1.76,
+          "p95_ms": 3.24
+        },
+        "unit_rrf_adapt": {
+          "n": 60,
+          "r1": 86.7,
+          "r3": 96.7,
+          "r5": 96.7,
+          "mrr": 0.908,
+          "p50_ms": 1.82,
+          "p95_ms": 3.27
+        }
+      }
+    }
+  ],
+  "temp_sweep": {
+    "chemistry": {
+      "0.08": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 75.0,
+        "r5": 80.0,
+        "mrr": 0.744,
+        "p50_ms": 1.97,
+        "p95_ms": 3.54
+      },
+      "0.15": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 77.5,
+        "r5": 82.5,
+        "mrr": 0.755,
+        "p50_ms": 1.72,
+        "p95_ms": 3.61
+      },
+      "0.25": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 77.5,
+        "r5": 85.0,
+        "mrr": 0.751,
+        "p50_ms": 1.73,
+        "p95_ms": 4.46
+      },
+      "0.5": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 77.5,
+        "r5": 85.0,
+        "mrr": 0.752,
+        "p50_ms": 1.87,
+        "p95_ms": 3.91
+      },
+      "1.0": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 77.5,
+        "r5": 85.0,
+        "mrr": 0.752,
+        "p50_ms": 1.58,
+        "p95_ms": 3.32
+      },
+      "adaptive": {
+        "n": 40,
+        "r1": 67.5,
+        "r3": 77.5,
+        "r5": 85.0,
+        "mrr": 0.752,
+        "p50_ms": 1.99,
+        "p95_ms": 4.36
+      }
+    },
+    "physics": {
+      "0.08": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 5.21,
+        "p95_ms": 8.63
+      },
+      "0.15": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 5.38,
+        "p95_ms": 8.97
+      },
+      "0.25": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 5.63,
+        "p95_ms": 8.93
+      },
+      "0.5": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 5.36,
+        "p95_ms": 9.01
+      },
+      "1.0": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 4.97,
+        "p95_ms": 11.38
+      },
+      "adaptive": {
+        "n": 37,
+        "r1": 73.0,
+        "r3": 91.9,
+        "r5": 97.3,
+        "mrr": 0.826,
+        "p50_ms": 5.48,
+        "p95_ms": 9.78
+      }
+    },
+    "biology": {
+      "0.08": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "0.15": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "0.25": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "0.5": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "1.0": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      },
+      "adaptive": {
+        "n": 0,
+        "r1": 0.0,
+        "r3": 0.0,
+        "r5": 0.0,
+        "mrr": 0.0,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0
+      }
+    },
+    "mathematics": {
+      "0.08": {
+        "n": 60,
+        "r1": 85.0,
+        "r3": 95.0,
+        "r5": 95.0,
+        "mrr": 0.896,
+        "p50_ms": 1.76,
+        "p95_ms": 3.9
+      },
+      "0.15": {
+        "n": 60,
+        "r1": 86.7,
+        "r3": 96.7,
+        "r5": 96.7,
+        "mrr": 0.908,
+        "p50_ms": 1.85,
+        "p95_ms": 3.77
+      },
+      "0.25": {
+        "n": 60,
+        "r1": 88.3,
+        "r3": 96.7,
+        "r5": 96.7,
+        "mrr": 0.917,
+        "p50_ms": 1.81,
+        "p95_ms": 2.86
+      },
+      "0.5": {
+        "n": 60,
+        "r1": 88.3,
+        "r3": 96.7,
+        "r5": 96.7,
+        "mrr": 0.917,
+        "p50_ms": 1.9,
+        "p95_ms": 3.23
+      },
+      "1.0": {
+        "n": 60,
+        "r1": 86.7,
+        "r3": 96.7,
+        "r5": 96.7,
+        "mrr": 0.908,
+        "p50_ms": 1.76,
+        "p95_ms": 3.25
+      },
+      "adaptive": {
+        "n": 60,
+        "r1": 86.7,
+        "r3": 96.7,
+        "r5": 96.7,
+        "mrr": 0.908,
+        "p50_ms": 1.82,
+        "p95_ms": 3.27
+      }
+    }
+  },
+  "unified_4book": {
+    "total_pages": 1228,
+    "total_chunks": 2225,
+    "total_questions": 314,
+    "total_section_questions": 137,
+    "build_s": 2.107,
+    "rss_mb": 299.9,
+    "subject_routing_acc_pct": 90.8,
+    "confusion_matrix": {
+      "chemistry": {
+        "chemistry": 74,
+        "physics": 1,
+        "biology": 3,
+        "mathematics": 2
+      },
+      "physics": {
+        "chemistry": 2,
+        "physics": 73,
+        "biology": 4,
+        "mathematics": 1
+      },
+      "biology": {
+        "chemistry": 1,
+        "physics": 5,
+        "biology": 68,
+        "mathematics": 0
+      },
+      "mathematics": {
+        "chemistry": 2,
+        "physics": 5,
+        "biology": 3,
+        "mathematics": 70
+      }
+    },
+    "raw_bm25_subject": {
+      "n": 314,
+      "r1": 93.6,
+      "r3": 96.8,
+      "r5": 98.7,
+      "mrr": 0.955,
+      "p50_ms": 3.79,
+      "p95_ms": 10.3
+    },
+    "edge_adapt_subject": {
+      "n": 314,
+      "r1": 93.6,
+      "r3": 96.5,
+      "r5": 98.4,
+      "mrr": 0.954,
+      "p50_ms": 8.01,
+      "p95_ms": 15.97
+    },
+    "raw_bm25_unit": {
+      "n": 314,
+      "r1": 85.4,
+      "r3": 91.4,
+      "r5": 93.9,
+      "mrr": 0.89,
+      "p50_ms": 3.86,
+      "p95_ms": 10.37
+    },
+    "edge_adapt_unit": {
+      "n": 314,
+      "r1": 86.0,
+      "r3": 90.8,
+      "r5": 94.6,
+      "mrr": 0.893,
+      "p50_ms": 7.84,
+      "p95_ms": 15.82
+    },
+    "raw_bm25_section": {
+      "n": 137,
+      "r1": 78.8,
+      "r3": 89.8,
+      "r5": 92.7,
+      "mrr": 0.849,
+      "p50_ms": 4.7,
+      "p95_ms": 10.7
+    },
+    "edge_adapt_section": {
+      "n": 137,
+      "r1": 75.2,
+      "r3": 84.7,
+      "r5": 92.0,
+      "mrr": 0.816,
+      "p50_ms": 8.85,
+      "p95_ms": 17.67
+    }
+  }
+}

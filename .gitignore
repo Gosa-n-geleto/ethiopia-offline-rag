@@ -1,0 +1,33 @@
+﻿# Exclude copyrighted textbooks, compiled PDFs, and archive bundles
+*.pdf
+*.zip
+data/raw/
+paper/
+paper_final/
+
+# Exclude local LLM binaries, model weights, and virtual environments
+*.gguf
+*.bin
+tools/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Exclude checkpoints and OS clutter
+results/*_checkpoint.jsonl
+.DS_Store
+Thumbs.db
+
+# Temporary manuscript build/patch scripts
+scripts/build_final_manuscript.py
+scripts/patch_typos_and_tone.py
+scripts/polish_layout_final.py
+scripts/integrate_n60_paper.py
+scripts/write_readme.py
+scripts/write_reconciled_paper.py
+scripts/expand_paper.py
+scripts/fix_review_figures.py
+
+paper_archive/

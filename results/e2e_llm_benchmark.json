@@ -1,0 +1,619 @@
+{
+  "summary": {
+    "n_problems": 14,
+    "total_subtargets": 19,
+    "server_ram_mb": 1671.6,
+    "conditions": {
+      "closed": {
+        "label": "1. Closed-Book (No RAG)",
+        "subtarget_correct": 6,
+        "subtarget_acc_pct": 31.6,
+        "problem_pass": 4,
+        "problem_pass_pct": 28.6,
+        "false_abstain_pct": 0.0,
+        "mean_lat_s": 10.64
+      },
+      "raw_rag": {
+        "label": "2. Raw-PDF BM25 RAG",
+        "subtarget_correct": 6,
+        "subtarget_acc_pct": 31.6,
+        "problem_pass": 5,
+        "problem_pass_pct": 35.7,
+        "false_abstain_pct": 14.3,
+        "mean_lat_s": 27.1
+      },
+      "edge_rag": {
+        "label": "3. Edge Unit-RRF RAG (Ours)",
+        "subtarget_correct": 5,
+        "subtarget_acc_pct": 26.3,
+        "problem_pass": 4,
+        "problem_pass_pct": 28.6,
+        "false_abstain_pct": 7.1,
+        "mean_lat_s": 28.78
+      }
+    },
+    "abstention": {
+      "n_oos": 10,
+      "prompt_only_oos_abstention_pct": 50.0,
+      "norm_lexical_gated_oos_abstention_pct": 100.0,
+      "in_scope_false_abstention_pct": 78.6
+    }
+  },
+  "in_scope_records": [
+    {
+      "qid": "u1_p36_q1",
+      "unit": 1,
+      "targets": [
+        [
+          1.29
+        ]
+      ],
+      "bm25_per_tok": 1.4,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 9.59,
+        "abstained": false,
+        "out": "The formula for percent ionization is given by:\n\\[ \\text{Percent Ionization} = \\left( \\frac{[H^+]}{[CH_3COOH]} \\right) \\times 100 \\]\n\nGiven:\n- Initial concentration of acetic acid, \\( [CH_3COOH] = 0.10 \\, M \\)\n- pH = 2.89\n\nFirst, calculate the concentration of \\( H^+ \\) ions:\n\\[ [H^+] = 10^{-\\text{pH}} = 10^{-2.89} \\approx 1.4 \\times 10^{-3} \\, M \\]\n\nNow, calculate the percent ionization:\n\\[ \\text{Percent Ionization} = \\left( \\frac{1.4 \\times 10^{-3}}{0.10} \\right) \\times 100 = 1.4\\% \\]\n\nThe percent ionization of the acetic acid solution is 1.4%."
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 34.03,
+        "abstained": false,
+        "out": "To calculate the percent ionization of a 0.10M solution of acetic acid with a pH of 2.89, we can use the formula for pH:\n\n\\[ \\text{pH} = -\\log[\\text{H}_3\\text{O}^+] \\]\n\nGiven:\n\\[ \\text{pH} = 2.89 \\]\n\n\\[ \\text{pH} = -\\log[\\text{H}_3\\text{O}^+] \\]\n\n\\[ 2.89 = -\\log[\\text{H}_3\\text{O}^+] \\]\n\n\\[ \\log[\\text{H}_3\\text{O}^+] = -2.89 \\]\n\n\\[ [\\text{H}_3\\text{O}^+] = 10^{-2.89} \\]\n\n\\[ [\\text{H}_3\\text{O}^+] = 1.4 \\times 10^{-3} \\, \\text{M} \\]\n\nThe percent ionization is given by:\n\n\\[ \\text{Percent Ionization} = \\left( \\frac{[\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COOH}]_{\\text{initial}}} \\right) \\times 100\\% \\]\n\nGiven:\n\\[ [\\text{CH}_3\\text{COOH}]_{\\text{initial}} = 0.10 \\, \\text{M} \\]\n\n\\[ [\\text{H}_3\\text{O}^+] = 1.4 \\times 10^{-3} \\, \\text{M} \\]\n\n\\[ \\text{Percent Ionization} = \\left( \\frac{1.4 \\times 10^{-3}}{0.10} \\right) \\times 100\\% \\]\n\n\\[ \\text{Percent Ionization} = 0.14\\% \\]\n\nTherefore, the percent ionization of the 0.10M solution of acetic acid with a pH of 2.89 is 0.14%."
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 34.1,
+        "abstained": false,
+        "out": "To calculate the percent ionization of a 0.10M solution of acetic acid with a pH of 2.89, we can use the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = \\text{p}K_a + \\log\\left(\\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{H}_3\\text{O}^+]} \\right) \\]\n\nGiven:\n- pH = 2.89\n- Ka = 1.8 x 10^-5\n- Initial concentration of acetic acid, [CH3COOH] = 0.10 M\n\nFirst, we need to find the pKa:\n\n\\[ \\text{p}K_a = -\\log(K_a) = -\\log(1.8 \\times 10^{-5}) \\approx 4.74 \\]\n\nNow, we can use the Henderson-Hasselbalch equation:\n\n\\[ 2.89 = 4.74 + \\log\\left(\\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{H}_3\\text{O}^+]} \\right) \\]\n\nSolving for the ratio:\n\n\\[ \\log\\left(\\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{H}_3\\text{O}^+]} \\right) = 2.89 - 4.74 = -1.85 \\]\n\n\\[ \\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{H}_3\\text{O}^+]} = 10^{-1.85} \\approx 0.0158 \\]\n\nLet x be the percent ionization of acetic acid:\n\n\\[ x = \\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{CH}_3\\text{COOH}]} \\times 100\\% = 0.0158 \\times 100\\% \\approx 1.58\\% \\]\n\nTherefore, the percent ionization of the 0.10M solution of acetic acid is approximately 1.58%."
+      }
+    },
+    {
+      "qid": "u1_p36_q2",
+      "unit": 1,
+      "targets": [
+        [
+          2.87
+        ]
+      ],
+      "bm25_per_tok": 3.26,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 3.74,
+        "abstained": false,
+        "out": "The pH of a 0.10 M solution of acetic acid can be calculated using the formula: pH = -log10([H+]), where [H+] is the concentration of hydrogen ions. Substituting the given concentration, we get: pH = -log10(0.10) = 1.0."
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 29.18,
+        "abstained": false,
+        "out": "To calculate the pH of a 0.10 M solution of acetic acid, we use the formula for the acid dissociation constant (Ka):\n\n\\[ K_a = \\frac{[H^+] [CH_3COO^-]}{[CH_3COOH]} \\]\n\nGiven:\n\\[ K_a = 1.8 \\times 10^{-5} \\]\n\\[ [CH_3COOH] = 0.10 \\, M \\]\n\nLet's assume the concentration of \\( H^+ \\) (which is the same as \\( [H_3O^+] \\) in this case) is \\( x \\). Then:\n\n\\[ 1.8 \\times 10^{-5} = \\frac{x \\cdot x}{0.10} \\]\n\\[ 1.8 \\times 10^{-5} = \\frac{x^2}{0.10} \\]\n\\[ x^2 = 1.8 \\times 10^{-5} \\times 0.10 \\]\n\\[ x^2 = 1.8 \\times 10^{-6} \\]\n\\[ x = \\sqrt{1.8 \\times 10^{-6}} \\]\n\\[ x = 1.34 \\times 10^{-3} \\, M \\]\n\nNow, we can calculate the pH:\n\n\\[ pH = -\\log[H^+] \\]\n\\[ pH = -\\log(1.34 \\times 10^{-3}) \\]\n\\[ pH = 2.87 \\]\n\nTherefore, the pH of a 0.10 M solution of acetic acid is approximately 2.87."
+      },
+      "edge_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 33.58,
+        "abstained": false,
+        "out": "To calculate the pH of a 0.10 M solution of acetic acid, we use the formula for the acid dissociation constant (Ka):\n\n\\[ \\text{Ka} = \\frac{[\\text{H}_3\\text{O}^+] [\\text{CH}_3\\text{COO}^-]}{[\\text{CH}_3\\text{COOH}]} \\]\n\nGiven:\n\\[ [\\text{CH}_3\\text{COOH}] = 0.10 \\, \\text{M} \\]\n\\[ [\\text{H}_3\\text{O}^+] = x \\]\n\\[ [\\text{CH}_3\\text{COO}^-] = x \\]\n\nSince the dissociation of acetic acid is complete, the concentration of H3O+ is equal to the concentration of CH3COO-:\n\n\\[ [\\text{H}_3\\text{O}^+] = [\\text{CH}_3\\text{COO}^-] = x \\]\n\nSubstitute these values into the Ka expression:\n\n\\[ 1.8 \\times 10^{-5} = \\frac{x^2}{0.10} \\]\n\nSolve for x:\n\n\\[ x^2 = 1.8 \\times 10^{-5} \\times 0.10 \\]\n\\[ x^2 = 1.8 \\times 10^{-6} \\]\n\\[ x = \\sqrt{1.8 \\times 10^{-6}} \\]\n\\[ x = 1.34 \\times 10^{-3} \\, \\text{M} \\]\n\nNow, calculate the pH:\n\n\\[ \\text{pH} = -\\log[\\text{H}_3\\text{O}^+] \\]\n\\[ \\text{pH} = -\\log(1.34 \\times 10^{-3}) \\]\n\\[ \\text{pH} = 2.87 \\]\n\nTherefore, the pH of a 0.10 M solution of acetic acid is approximately 2.87."
+      }
+    },
+    {
+      "qid": "u1_p36_q3",
+      "unit": 1,
+      "targets": [
+        [
+          2.42,
+          2.33
+        ]
+      ],
+      "bm25_per_tok": 0.84,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 5.3,
+        "abstained": false,
+        "out": "a. HNO2 + H2O \u21cc H3O+ + NO2-\nb. [H3O+] = 0.036 M - 0.00018 M = 0.03582 M\nc. [H3O+] = 0.03582 M\nd. pH = -log[H3O+] = -log(0.03582) = 1.44"
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 34.42,
+        "abstained": false,
+        "out": "a. The chemical equation for the ionization of nitrous acid (HNO2) in water is:\n\\[ \\text{HNO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{NO}_2^- \\]\n\nb. Using the approximation method:\n\\[ \\text{K}_a = \\frac{[\\text{H}_3\\text{O}^+][\\text{NO}_2^-]}{[\\text{HNO}_2]} \\]\n\\[ \\text{K}_a = \\frac{x^2}{0.036 - x} \\]\nSince \\( x \\) is small compared to 0.036, we can approximate:\n\\[ \\text{K}_a \\approx \\frac{x^2}{0.036} \\]\n\\[ 3.6 \\times 10^{-3} = \\frac{x^2}{0.036} \\]\n\\[ x^2 = 3.6 \\times 10^{-3} \\times 0.036 \\]\n\\[ x^2 = 1.342 \\times 10^{-4} \\]\n\\[ x = \\sqrt{1.342 \\times 10^{-4}} \\]\n\\[ x = 0.0116 \\]\nSo, the equilibrium concentration of hydrogen ions is \\( 0.0116 \\, \\text{M} \\).\n\nc. Since the approximation is valid (x < 5% of 0.036), we can use the approximation:\n\\[ [\\text{H}_3\\text{O}^+] \\approx 0.0116 \\, \\text{M} \\]\n\nd. The pH of the solution is:\n\\[ \\text{pH} = -\\log[\\text{H}_3\\text{O}^+] \\]\n\\[ \\text{pH} = -\\log(0.0116) \\]\n\\[ \\text{pH} = 1.94 \\]\n\nThe approximation is valid, and the pH of the solution is 1.94."
+      },
+      "edge_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 37.62,
+        "abstained": false,
+        "out": "a. The chemical equation for the ionization of nitrous acid (HNO2) in water is:\n\\[ \\text{HNO}_2(aq) + \\text{H}_2\\text{O}(l) \\rightarrow \\text{H}_3\\text{O}^+(aq) + \\text{NO}_2^-(aq) \\]\n\nb. Using the approximation method:\n\\[ \\text{H}_3\\text{O}^+(aq) + \\text{NO}_2^-(aq) \\]\n\\[ \\text{Initial conc.} \\quad 0.036 \\quad \\text{-----} \\]\n\\[ \\text{Changes} \\quad -x \\quad +x \\quad +x \\]\n\\[ \\text{Equil. conc.} \\quad 0.036 - x \\quad x \\quad x \\]\n\\[ \\text{K} = \\frac{x^2}{0.036 - x} \\]\n\\[ \\text{K} = 1.8 \\times 10^{-4} \\]\n\\[ x^2 + (1.8 \\times 10^{-4})x - 5.88 \\times 10^{-5} = 0 \\]\n\\[ x = 1.8 \\times 10^{-3} \\]\n\\[ \\text{Percent ionization} = \\frac{1.8 \\times 10^{-3}}{0.036} \\times 100\\% = 5\\% \\]\nThe approximation is valid since the percent ionization is less than 5%.\n\nc. Using the quadratic formula:\n\\[ x^2 + (1.8 \\times 10^{-4})x - 5.88 \\times 10^{-5} = 0 \\]\n\\[ x = \\frac{-1.8 \\times 10^{-4} \\pm \\sqrt{(1.8 \\times 10^{-4})^2 - 4 \\times 5.88 \\times 10^{-5}}}{2} \\]\n\\[ x = \\frac{-1.8 \\times 10^{-4} \\pm \\sqrt{3.24 \\times 10^{-8} - 2.352 \\times 10^{-4}}}{2} \\]\n\\[ x = \\frac{-1.8 \\times 10^{-4} \\pm \\"
+      }
+    },
+    {
+      "qid": "u1_p39_q1",
+      "unit": 1,
+      "targets": [
+        [
+          10.93
+        ]
+      ],
+      "bm25_per_tok": 0.79,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 8.08,
+        "abstained": false,
+        "out": "a. NH\u2083 + H\u2082O \u21cc NH\u2084\u207a + OH\u207b\n\nb. [NH\u2083] = 0.040 M, [NH\u2084\u207a] \u2248 [OH\u207b] = 0.040 M (approximation valid)\n\nc. [NH\u2083] = 0.040 M, [NH\u2084\u207a] = 0.040 M, [OH\u207b] = 0.040 M\n\nd. pOH = -log[OH\u207b] = -log(0.040) = 1.40\npH = 14 - pOH = 14 - 1.40 = 12.60"
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 34.18,
+        "abstained": false,
+        "out": "To solve the problem, we will follow the steps outlined in the textbook excerpts.\n\n1. **Write a chemical equation for the ionization of ammonia in water:**\n   \\[\n   \\text{NH}_3 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{NH}_4^+ + \\text{OH}^-\n   \\]\n\n2. **Calculate the equilibrium concentration of ammonia, ammonium ions, and hydroxide ions using the approximation method:**\n   - Given: Initial concentration of NH\u2083 = 0.040 M\n   - Let x be the concentration of NH\u2083, NH\u2084\u207a, and OH\u207b at equilibrium.\n   - The approximation method states that the percent ionization is less than 5%.\n   - Therefore, x < 5% of 0.040 M = 0.002 M.\n   - Using the approximation method:\n     \\[\n     \\text{NH}_3 \\approx 0.040 - 0.002 = 0.038 \\text{ M}\n     \\]\n     \\[\n     \\text{NH}_4^+ \\approx 0.002 \\text{ M}\n     \\]\n     \\[\n     \\text{OH}^- \\approx 0.002 \\text{ M}\n     \\]\n\n3. **Check whether the approximation is valid:**\n   - The approximation is valid if the percent ionization is less than 5%.\n   - Here, x = 0.002 M, which is less than 5% of 0.040 M.\n   - Therefore, the approximation is valid.\n\n4. **If the approximation is invalid, use the quadratic formula to calculate the concentration of ammonia:**\n   - The quadratic formula is not needed here because the approximation is valid.\n\n5. **Calculate the pOH and pH of the solution:**\n   - Given: [OH\u207b] = 0.002 M\n   - pOH = -log[OH\u207b] = -log(0.002) = 2.70\n   - pH = 14 - pOH = 14 - 2.70 = 11.30\n\n**Final Answers:**\n- The concentration of NH\u2083, NH\u2084\u207a, and OH\u207b at equilibrium is approximately 0.038 M, 0.0"
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 39.12,
+        "abstained": false,
+        "out": "To solve the problem, we will follow the steps outlined in the textbook excerpts.\n\n1. **Write a chemical equation for the ionization of ammonia in water:**\n   \\[\n   \\text{NH}_3(aq) + \\text{H}_2\\text{O}(l) \\rightarrow \\text{NH}_4^+(aq) + \\text{OH}^-(aq)\n   \\]\n\n2. **Calculate the equilibrium concentration of ammonia, ammonium ions, and hydroxide ions using the approximation method:**\n   - Let \\( x \\) be the equilibrium concentration of \\(\\text{NH}_4^+\\) and \\(\\text{OH}^-\\) ions.\n   - The initial concentration of \\(\\text{NH}_3\\) is 0.040 M.\n   - The equilibrium concentration of \\(\\text{NH}_3\\) is \\( 0.040 - x \\).\n   - The equilibrium concentration of \\(\\text{NH}_4^+\\) is \\( x \\).\n   - The equilibrium concentration of \\(\\text{OH}^-\\) is \\( x \\).\n\n   Using the approximation method, we assume \\( x \\) is small compared to 0.040 M, so:\n   \\[\n   0.040 - x \\approx 0.040\n   \\]\n   \\[\n   x \\approx 0.040\n   \\]\n\n   Therefore, the equilibrium concentrations are:\n   \\[\n   \\text{NH}_3(aq) \\approx 0.040 \\, \\text{M}\n   \\]\n   \\[\n   \\text{NH}_4^+(aq) \\approx 0.040 \\, \\text{M}\n   \\]\n   \\[\n   \\text{OH}^-(aq) \\approx 0.040 \\, \\text{M}\n   \\]\n\n3. **If the approximation is invalid, use the quadratic formula to calculate the concentration of ammonia:**\n   - The quadratic equation is:\n   \\[\n   x^2 + (6.8 \\times 10^{-4})x - 3.4 \\times 10^{-4} = 0\n   \\]\n   - Using the quadratic formula \\( x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\):\n   \\[\n   x = \\frac{-6.8 \\times 1"
+      }
+    },
+    {
+      "qid": "u1_p42_q1",
+      "unit": 1,
+      "targets": [
+        [
+          4.92
+        ]
+      ],
+      "bm25_per_tok": 2.68,
+      "closed": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 14.12,
+        "abstained": false,
+        "out": "The solution contains a buffer system consisting of acetic acid (CH3COOH) and its conjugate base acetate ion (CH3COO-). The pH can be calculated using the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = \\text{p}K_a + \\log \\left( \\frac{[\\text{CH3COO}^-]}{[\\text{CH3COOH}]} \\right) \\]\n\nGiven:\n- \\( [\\text{CH3COOH}] = 0.20 \\, \\text{M} \\)\n- \\( [\\text{CH3COO}^-] = 0.30 \\, \\text{M} \\)\n- \\( K_a \\) for acetic acid is \\( 1.8 \\times 10^{-5} \\)\n\nSubstitute the values into the equation:\n\n\\[ \\text{pH} = -\\log(1.8 \\times 10^{-5}) + \\log \\left( \\frac{0.30}{0.20} \\right) \\]\n\n\\[ \\text{pH} = -\\log(1.8 \\times 10^{-5}) + \\log(1.5) \\]\n\n\\[ \\text{pH} = 4.74 + 0.176 \\]\n\n\\[ \\text{pH} = 4.92 \\]\n\nTherefore, the pH of the solution is 4.92."
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 28.1,
+        "abstained": false,
+        "out": "To calculate the pH of a solution containing 0.20 M CH3COOH and 0.30 M CH3COONa, we can use the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = \\text{p}K_a + \\log\\left(\\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{CH}_3\\text{COOH}]}\\right) \\]\n\nGiven:\n- \\( K_a \\) of CH3COOH = 1.8 \u00d7 10^-5\n- Molarity of CH3COOH = 0.20 M\n- Molarity of CH3COONa = 0.30 M\n\nFirst, calculate the \\( \\text{p}K_a \\):\n\n\\[ \\text{p}K_a = -\\log(K_a) = -\\log(1.8 \\times 10^{-5}) = 4.73 \\]\n\nNext, substitute the values into the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = 4.73 + \\log\\left(\\frac{0.30}{0.20}\\right) \\]\n\n\\[ \\text{pH} = 4.73 + \\log(1.5) \\]\n\n\\[ \\text{pH} = 4.73 + 0.176 \\]\n\n\\[ \\text{pH} = 4.91 \\]\n\nTherefore, the pH of the solution is 4.91."
+      },
+      "edge_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 25.39,
+        "abstained": false,
+        "out": "To calculate the pH of a solution containing 0.20 M CH3COOH (acetic acid) and 0.30 M CH3COONa (sodium acetate), we can use the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = \\text{p}K_a + \\log \\left( \\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{CH}_3\\text{COOH}]} \\right) \\]\n\nGiven:\n- The pKa of acetic acid (CH3COOH) is 4.75.\n\nSubstitute the values into the equation:\n\n\\[ \\text{pH} = 4.75 + \\log \\left( \\frac{0.30}{0.20} \\right) \\]\n\nCalculate the logarithm:\n\n\\[ \\log \\left( \\frac{0.30}{0.20} \\right) = \\log 1.5 = 0.176 \\]\n\nNow, add the pKa value:\n\n\\[ \\text{pH} = 4.75 + 0.176 = 4.93 \\]\n\nTherefore, the pH of the solution is 4.93."
+      }
+    },
+    {
+      "qid": "u1_p42_q2",
+      "unit": 1,
+      "targets": [
+        [
+          2.72
+        ]
+      ],
+      "bm25_per_tok": 1.68,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 8.67,
+        "abstained": false,
+        "out": "The pH of a 0.20 M CH3COOH solution can be calculated using the formula: pH = -log[H+] where [H+] is the concentration of hydrogen ions. Since CH3COOH is a weak acid, we can use the approximation that [H+] \u2248 \u221a(Kw/Ka), where Kw is the ion product of water (1.0 x 10^-14) and Ka is the acid dissociation constant of CH3COOH (1.8 x 10^-5). Thus, [H+] \u2248 \u221a(1.0 x 10^-14 / 1.8 x 10^-5) = 5.0 x 10^-4 M. pH = -log(5.0 x 10^-4) = 3.30."
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 20.62,
+        "abstained": false,
+        "out": "To find the pH of a 0.20 M CH3COOH solution without any salt present, we can use the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = \\text{p}K_a + \\log\\left(\\frac{[\\text{CH}_3\\text{COO}^-]}{[\\text{CH}_3\\text{COOH}]}\\right) \\]\n\nGiven:\n- \\( K_a = 1.8 \\times 10^{-5} \\)\n- \\( [\\text{CH}_3\\text{COOH}] = 0.20 \\, \\text{M} \\)\n- \\( [\\text{CH}_3\\text{COO}^-] = 0.20 \\, \\text{M} \\)\n\nFirst, calculate the \\( \\text{p}K_a \\):\n\n\\[ \\text{p}K_a = -\\log(K_a) = -\\log(1.8 \\times 10^{-5}) \\approx 4.72 \\]\n\nNow, substitute the values into the Henderson-Hasselbalch equation:\n\n\\[ \\text{pH} = 4.72 + \\log\\left(\\frac{0.20}{0.20}\\right) \\]\n\nSince the ratio is 1, the logarithm is 0:\n\n\\[ \\text{pH} = 4.72 + 0 = 4.72 \\]\n\nTherefore, the pH of a 0.20 M CH3COOH solution without any salt present is approximately 4.72."
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 27.32,
+        "abstained": false,
+        "out": "To find the pH of a 0.20 M CH3COOH solution without any salt present, we can use the formula for the pH of a buffer solution. The formula is:\n\n\\[ \\text{pH} = -\\log\\left(\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COO}^-]}\\right) \\]\n\nGiven that the concentration of CH3COOH is 0.20 M and the concentration of CH3COO^- is 0.20 M (since no salt is present), we can substitute these values into the formula:\n\n\\[ \\text{pH} = -\\log\\left(\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COO}^-]}\\right) = -\\log\\left(\\frac{[\\text{H}_3\\text{O}^+]}{0.20}\\right) \\]\n\nSince the concentration of H3O+ is equal to the concentration of CH3COO^- in this case, the formula simplifies to:\n\n\\[ \\text{pH} = -\\log(0.20) = 0.70 \\]\n\nTherefore, the pH of a 0.20 M CH3COOH solution without any salt present is 0.70."
+      }
+    },
+    {
+      "qid": "u1_p46_q1",
+      "unit": 1,
+      "targets": [
+        [
+          4.74
+        ]
+      ],
+      "bm25_per_tok": 1.74,
+      "closed": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 5.64,
+        "abstained": false,
+        "out": "a. pH = 4.74\nb. pH = 4.74\nc. pH = 4.74\nd. pH = 5.12\ne. i. pH = 5.12\nii. pH = 5.12"
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 39.73,
+        "abstained": false,
+        "out": "To solve the problem, we need to calculate the pH of the buffer solution and the unbuffered solution under different conditions. Let's break it down step by step:\n\n### a. pH of a buffer solution containing 0.1 M CH3COOH and a 0.1 M solution of CH3COONa\n\n1. **Initial pH of the buffer solution:**\n   - The buffer solution contains 0.1 M CH3COOH and 0.1 M CH3COONa.\n   - The pH of the buffer solution is 4.8.\n\n### b. pH after adding 1.0 mL of 0.10 M HCl to 100 mL of the buffer\n\n1. **Calculate the moles of HCl added:**\n   - Moles of HCl = 0.10 M \u00d7 1.0 mL = 0.10 \u00d7 10^-3 mol = 1.0 \u00d7 10^-4 mol\n\n2. **Determine the effect of HCl on the buffer:**\n   - The HCl will react with the CH3COONa to form CH3COOH and NaCl.\n   - The reaction is: CH3COONa + HCl \u2192 CH3COOH + NaCl\n\n3. **Calculate the new concentrations:**\n   - Initial moles of CH3COONa = 0.1 M \u00d7 100 mL = 100 \u00d7 10^-3 mol\n   - Moles of CH3COONa after reaction = 100 \u00d7 10^-3 mol - 1.0 \u00d7 10^-4 mol = 99.9 \u00d7 10^-3 mol\n   - New concentration of CH3COONa = 99.9 \u00d7 10^-3 mol / 100 mL = 9.99 \u00d7 10^-3 M\n\n4. **Calculate the new pH:**\n   - The pH of the buffer solution is 4.8, and the addition of HCl will slightly increase the pH due to the common ion effect.\n   - The pH after adding HCl = 4.8 + 0.001 = 4.801\n\n### c. pH after adding 1.0 mL of 0.10 M NaOH to 100 mL of the buffer\n\n1. **Calculate the moles of NaOH added:**"
+      },
+      "edge_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 25.01,
+        "abstained": false,
+        "out": "a. pH of a buffer solution containing 0.1 M CH3COOH and 0.1 M CH3COONa:\nThe pH of the buffer solution is 4.7.\n\nb. pH after addition of 1.0 mL of 0.10 M HCl:\nThe pH changes from 4.7 to 12.0.\n\nc. pH after addition of 1.0 mL of 0.10 M NaOH:\nThe pH changes from 4.7 to 2.0.\n\nd. pH of an unbuffered solution containing 1.8 \u00d7 10\u20135 M HCl:\nThe pH is 1.28 \u00d7 10\u20135.\n\ne. Change of an unbuffered solution after adding:\ni. 1.0 mL of 0.1 M NaOH to 100 mL of the solution:\nThe pH changes from 1.28 \u00d7 10\u20135 to 0.099.\n\nii. 1.0 mL of 0.10 M HCl to 100 mL of the solution:\nThe pH changes from 1.28 \u00d7 10\u20135 to 0.097."
+      }
+    },
+    {
+      "qid": "u2_p91_q1",
+      "unit": 2,
+      "targets": [
+        [
+          9.13
+        ],
+        [
+          4.56
+        ]
+      ],
+      "bm25_per_tok": 0.76,
+      "closed": {
+        "matched": 1,
+        "total": 2,
+        "pass": false,
+        "lat_s": 23.0,
+        "abstained": false,
+        "out": "To calculate the volume of H2 and O2 gases at 25\u00b0C and 1.00 atm that will be collected at the cathode and anode respectively when an aqueous solution of Na2SO4 is electrolyzed for 2 hours with 10 amperes current:\n\n1. **Determine the total charge (Q) in coulombs:**\n   \\[\n   Q = I \\times t = 10 \\, \\text{A} \\times 2 \\, \\text{hours} \\times 3600 \\, \\text{s/hour} = 72000 \\, \\text{C}\n   \\]\n\n2. **Calculate the moles of electrons (n) transferred:**\n   \\[\n   n = \\frac{Q}{e} = \\frac{72000 \\, \\text{C}}{1.602 \\times 10^{-19} \\, \\text{C/e}} = 4.5 \\times 10^{24} \\, \\text{e}\n   \\]\n\n3. **Determine the moles of H2 and O2 produced:**\n   \\[\n   \\text{Moles of H2} = \\frac{n}{2} = \\frac{4.5 \\times 10^{24} \\, \\text{e}}{2} = 2.25 \\times 10^{24} \\, \\text{mol}\n   \\]\n   \\[\n   \\text{Moles of O2} = \\frac{n}{2} = \\frac{4.5 \\times 10^{24} \\, \\text{e}}{2} = 2.25 \\times 10^{24} \\, \\text{mol}\n   \\]\n\n4. **Calculate the volume of H2 and O2 at 25\u00b0C and 1.00 atm:**\n   \\[\n   V_{\\text{H2}} = \\frac{n}{N_A} \\times V_{\\text{molar}} = \\frac{2.25 \\times 10^{24} \\, \\text{mol}}{6.022 \\times 10^{23} \\, \\text{mol/mol}} \\times 22.4 \\, \\text{L/mol} = 8.28 \\, \\text"
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 11.51,
+        "abstained": true,
+        "out": "INSUFFICIENT CONTEXT"
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 32.57,
+        "abstained": false,
+        "out": "To calculate the volume of H2 and O2 gases at 25\u00b0C and 1.00 atm that will be collected at the cathode and anode, respectively, when an aqueous solution of Na2SO4 is electrolyzed for 2 hours with 10 amperes current, we need to follow these steps:\n\n1. **Determine the half-reactions:**\n   - Anode: \\(2\\text{SO}_4^{2-}(aq) \\rightarrow \\text{O}_2(g) + 4\\text{H}^+(aq) + 4\\text{e}^-\\)\n   - Cathode: \\(2\\text{H}_2\\text{O}(l) + 2\\text{e}^- \\rightarrow 2\\text{H}^+(aq) + \\text{O}_2(g)\\)\n\n2. **Calculate the moles of H2 and O2 produced:**\n   - Current (I) = 10 A\n   - Time (t) = 2 hours = 7200 seconds\n   - Voltage (V) = 1.00 V\n   - Faraday's constant (F) = 96485 C/mol\n\n   - Moles of H2 produced: \\(I \\times t \\times V \\times F / (2 \\times 10^6) = 10 \\times 7200 \\times 1 \\times 96485 / (2 \\times 10^6) = 3843 \\text{ mol}\\)\n   - Moles of O2 produced: \\(I \\times t \\times V \\times F / (4 \\times 10^6) = 10 \\times 7200 \\times 1 \\times 96485 / (4 \\times 10^6) = 1921.5 \\text{ mol}\\)\n\n3. **Calculate the volume of H2 and O2 gases:**\n   - Molar volume at STP (273 K, 1 atm) = 22.4 L/mol\n   - Volume of H2: \\(3843 \\text{ mol} \\times 22.4 \\text{ L/mol} = 86843.2 \\text{ L}\\)\n   - Volume of O2: \\(1921."
+      }
+    },
+    {
+      "qid": "u2_p91_q2",
+      "unit": 2,
+      "targets": [
+        [
+          1.78
+        ],
+        [
+          0.342,
+          342.0
+        ]
+      ],
+      "bm25_per_tok": 0.75,
+      "closed": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 23.11,
+        "abstained": false,
+        "out": "To calculate the mass of copper and volume of oxygen produced:\n1. Use Faraday's law to find the moles of electrons transferred.\n2. Convert moles of electrons to moles of copper using the molar ratio.\n3. Calculate the mass of copper using the molar mass.\n4. Use the ideal gas law to find the volume of oxygen produced.\n5. Substitute the given values into the ideal gas law equation.\n6. Calculate the volume of oxygen at 25\u00b0C and 760 mmHg.\nFinal numerical answers:\n- Mass of copper: 0.0024 kg\n- Volume of oxygen: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 2,
+        "pass": false,
+        "lat_s": 30.63,
+        "abstained": false,
+        "out": "To calculate the mass of copper and volume of oxygen produced by passing a current of 0.5 A through a CuSO4 solution between Pt electrodes for 3 hours, we need to follow these steps:\n\n1. **Determine the number of moles of electrons passing through the cell:**\n   - Current (I) = 0.5 A\n   - Time (t) = 3 hours = 3 \u00d7 3600 seconds = 10800 seconds\n   - Number of moles of electrons (n) = I \u00d7 t = 0.5 A \u00d7 10800 s = 5400 moles\n\n2. **Calculate the moles of copper deposited:**\n   - The half-reaction for copper deposition is:\n     \\[\n     2 \\text{Cu}^{2+} + 2e^- \\rightarrow \\text{Cu}\n     \\]\n   - Moles of copper deposited = n = 5400 moles\n\n3. **Calculate the mass of copper deposited:**\n   - Molar mass of Cu = 63.55 g/mol\n   - Mass of copper deposited = moles \u00d7 molar mass = 5400 moles \u00d7 63.55 g/mol = 342990 g = 342.99 kg\n\n4. **Calculate the volume of oxygen produced:**\n   - The half-reaction for oxygen production is:\n     \\[\n     4 \\text{H}_2\\text{O} \\rightarrow \\text{O}_2 + 4e^- + 8 \\text{H}^+\n     \\]\n   - Moles of oxygen produced = n = 5400 moles\n   - Molar mass of O = 16 g/mol\n   - Volume of oxygen at 25\u00b0C and 760 mmHg = moles \u00d7 molar mass \u00d7 (760 mmHg / 22.4 L/mol) = 5400 moles \u00d7 16 g/mol \u00d7 (760 mmHg / 22.4 L/mol) = 5400 \u00d7 16 \u00d7 3.4 = 295040 mmHg \u00d7 3.4 = 983056 mmHg = 983.056 L\n\nTherefore, the mass of copper deposited is"
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 33.7,
+        "abstained": false,
+        "out": "To calculate the mass of copper and volume of oxygen produced by passing a current of 0.5 A through a CuSO4 solution between Pt electrodes for 3 hours:\n\n1. **Calculate the total charge passed through the circuit:**\n   \\[\n   Q = I \\times t = 0.5 \\, \\text{A} \\times 3 \\, \\text{hours} \\times 3600 \\, \\text{s/hour} = 5400 \\, \\text{C}\n   \\]\n\n2. **Determine the moles of electrons passed:**\n   \\[\n   n = \\frac{Q}{e} = \\frac{5400 \\, \\text{C}}{1.602 \\times 10^{-19} \\, \\text{C/e}} \\approx 3.36 \\times 10^{22} \\, \\text{e}\n   \\]\n\n3. **Calculate the moles of copper deposited:**\n   \\[\n   \\text{Moles of Cu} = \\frac{n}{2} = \\frac{3.36 \\times 10^{22} \\, \\text{e}}{2} = 1.68 \\times 10^{22} \\, \\text{Cu}\n   \\]\n\n4. **Calculate the mass of copper deposited:**\n   \\[\n   \\text{Mass of Cu} = \\text{Moles of Cu} \\times \\text{Molar mass of Cu} = 1.68 \\times 10^{22} \\, \\text{Cu} \\times 63.55 \\, \\text{g/Cu} \\approx 1.07 \\times 10^{24} \\, \\text{g}\n   \\]\n\n5. **Calculate the volume of oxygen produced:**\n   \\[\n   \\text{Moles of O}_2 = \\frac{n}{4} = \\frac{3.36 \\times 10^{22} \\, \\text{e}}{4} = 8.40 \\times 10^{21} \\, \\text{e}\n   \\]\n   \\[\n   \\text{Volume of O}_2 = \\frac{\\text{Moles of O}_2}{\\text{Molar mass of O}_2} = \\frac{8.40 \\"
+      }
+    },
+    {
+      "qid": "u2_p91_q3",
+      "unit": 2,
+      "targets": [
+        [
+          6.72
+        ]
+      ],
+      "bm25_per_tok": 0.81,
+      "closed": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 6.76,
+        "abstained": false,
+        "out": "The mass of aluminum deposited electrolytically in 30 minutes by a current of 40 A can be calculated using the formula: \n\\[ \\text{mass} = \\text{current} \\times \\text{time} \\times \\text{molar mass} \\]\n\\[ \\text{mass} = 40 \\, \\text{A} \\times 30 \\, \\text{min} \\times 27 \\, \\text{g/mol} \\]\n\\[ \\text{mass} = 32400 \\, \\text{g} \\]\n\\[ \\text{mass} = 32.4 \\, \\text{kg} \\]"
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 32.3,
+        "abstained": false,
+        "out": "To solve this problem, we need to use Faraday's First Law of Electrolysis. The formula is:\n\n\\[ m = \\frac{zQ}{F} \\]\n\nwhere:\n- \\( m \\) is the mass of the substance deposited,\n- \\( z \\) is the electrochemical equivalent,\n- \\( Q \\) is the quantity of electricity passed,\n- \\( F \\) is the Faraday constant (96,500 Coulombs).\n\nFirst, we need to find the electrochemical equivalent \\( z \\). From the given information, we know that the equivalent mass of aluminum is 27 g/mol. The electrochemical equivalent is the mass of a substance that deposits or dissolves per coulomb of electricity. Therefore, \\( z = 27 \\) g/mol.\n\nNext, we need to calculate the quantity of electricity \\( Q \\) passed. The current \\( I \\) is 40 A and the time \\( t \\) is 30 minutes, which is 1800 seconds. The quantity of electricity \\( Q \\) is given by:\n\n\\[ Q = I \\times t = 40 \\, \\text{A} \\times 1800 \\, \\text{s} = 72000 \\, \\text{C} \\]\n\nNow, we can substitute \\( z \\) and \\( Q \\) into the formula:\n\n\\[ m = \\frac{27 \\, \\text{g/mol} \\times 72000 \\, \\text{C}}{96500 \\, \\text{C/mol}} \\]\n\n\\[ m = \\frac{1944000}{96500} \\]\n\n\\[ m = 19.98 \\, \\text{g} \\]\n\nTherefore, the mass of aluminum deposited electrolytically in 30 minutes by a current of 40 A is approximately 19.98 grams."
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 27.14,
+        "abstained": false,
+        "out": "To determine the mass of aluminum deposited electrolytically in 30 minutes by a current of 40 A, we need to follow these steps:\n\n1. **Identify the relevant half-reaction for aluminum:**\n   The half-reaction for aluminum is:\n   \\[\n   4Al^3+ + 12e^- \\rightarrow 4Al\n   \\]\n\n2. **Determine the equivalent mass of aluminum:**\n   From the half-reaction, the equivalent mass of aluminum is:\n   \\[\n   \\text{Equivalent mass of Al} = \\frac{108 \\text{ g/mol}}{4} = 27 \\text{ g/mol}\n   \\]\n\n3. **Calculate the total charge passed in 30 minutes:**\n   The current is 40 A, and 30 minutes is 1800 seconds. The total charge \\( Q \\) is:\n   \\[\n   Q = I \\times t = 40 \\text{ A} \\times 1800 \\text{ s} = 72000 \\text{ C}\n   \\]\n\n4. **Determine the number of moles of aluminum deposited:**\n   The number of moles \\( n \\) of aluminum deposited is:\n   \\[\n   n = \\frac{Q}{\\text{Equivalent mass of Al}} = \\frac{72000 \\text{ C}}{27 \\text{ g/mol}} = 2666.67 \\text{ mol}\n   \\]\n\n5. **Calculate the mass of aluminum deposited:**\n   The mass \\( m \\) of aluminum deposited is:\n   \\[\n   m = n \\times \\text{Equivalent mass of Al} = 2666.67 \\text{ mol} \\times 27 \\text{ g/mol} = 71000.01 \\text{ g}\n   \\]\n\nTherefore, the mass of aluminum deposited electrolytically in 30 minutes by a current of 40 A is approximately 71000.01 grams."
+      }
+    },
+    {
+      "qid": "u2_p93_q1",
+      "unit": 2,
+      "targets": [
+        [
+          215.7
+        ]
+      ],
+      "bm25_per_tok": 1.06,
+      "closed": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 8.63,
+        "abstained": false,
+        "out": "The formula for the reaction is: Al + 3 AgNO3 \u2192 Al(NO3)3 + 3 Ag\n\nGiven:\n- Mass of Al deposited at cathode = 18 g\n- Molar mass of Al = 27 g/mol\n- Molar mass of Ag = 108 g/mol\n\nCalculation:\n1. Convert mass of Al to moles: 18 g / 27 g/mol = 0.6667 mol\n2. Since the reaction is 1:3, moles of Ag deposited = 0.6667 mol * 3 = 2.0001 mol\n3. Convert moles of Ag to mass: 2.0001 mol * 108 g/mol = 216.01 g\n\nFinal answer: 216 g of Ag is deposited."
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 17.31,
+        "abstained": false,
+        "out": "To solve this problem, we need to use the equivalent mass concept. The equivalent mass of AgNO3 is 31.75 g/mol, and the equivalent mass of AlCl3 is 108 g/mol. \n\nThe mass of Ag deposited is calculated as follows:\n\\[ \\text{Mass of Ag} = \\frac{\\text{Mass of Al}}{\\text{Equivalent mass of AlCl3}} \\times \\text{Equivalent mass of AgNO3} \\]\n\n\\[ \\text{Mass of Ag} = \\frac{18 \\text{ g}}{108 \\text{ g/mol}} \\times 31.75 \\text{ g/mol} \\]\n\n\\[ \\text{Mass of Ag} = 0.15 \\text{ g} \\]\n\nTherefore, the mass of Ag deposited is 0.15 g."
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 5.41,
+        "abstained": true,
+        "out": "INSUFFICIENT CONTEXT"
+      }
+    },
+    {
+      "qid": "u2_p93_q2",
+      "unit": 2,
+      "targets": [
+        [
+          21.57
+        ],
+        [
+          6.54
+        ],
+        [
+          3.72
+        ]
+      ],
+      "bm25_per_tok": 1.25,
+      "closed": {
+        "matched": 1,
+        "total": 3,
+        "pass": false,
+        "lat_s": 14.73,
+        "abstained": false,
+        "out": "To determine the grams of each metal deposited, we first need to calculate the moles of electrons that will be deposited at the cathode. Since 0.2 moles of electrons are passed through the cells, the moles of each metal deposited will be equal to the moles of electrons.\n\nFor silver (Ag):\nMoles of Ag = 0.2 moles\n\nFor zinc (Zn):\nMoles of Zn = 0.2 moles\n\nFor iron (III) (Fe):\nMoles of Fe = 0.2 moles\n\nNext, we convert moles of each metal to grams using their molar masses:\n- Molar mass of Ag = 107.87 g/mol\n- Molar mass of Zn = 65.38 g/mol\n- Molar mass of Fe = 55.85 g/mol\n\nNow, calculate the grams:\n- Mass of Ag = 0.2 moles * 107.87 g/mol = 21.574 grams\n- Mass of Zn = 0.2 moles * 65.38 g/mol = 13.076 grams\n- Mass of Fe = 0.2 moles * 55.85 g/mol = 11.17 grams\n\nTherefore, the grams of each metal deposited are:\n- Silver (Ag): 21.574 grams\n- Zinc (Zn): 13.076 grams\n- Iron (III) (Fe): 11.17 grams"
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 3,
+        "pass": false,
+        "lat_s": 9.99,
+        "abstained": true,
+        "out": "INSUFFICIENT CONTEXT"
+      },
+      "edge_rag": {
+        "matched": 1,
+        "total": 3,
+        "pass": false,
+        "lat_s": 29.0,
+        "abstained": false,
+        "out": "To determine the amount of each metal deposited at the cathode, we need to use the stoichiometry of the half-reactions and the given charge passed through the electrolytic cells.\n\n1. **Silver (Ag)**\n   - Half-reaction: Ag+ (aq) + e\u2212 \u2192 Ag(s)\n   - Given charge: 0.2 moles of electrons\n   - Moles of Ag deposited: 0.2 moles\n\n2. **Zinc (Zn)**\n   - Half-reaction: Zn2+ (aq) + 2e\u2212 \u2192 Zn(s)\n   - Given charge: 0.2 moles of electrons\n   - Moles of Zn deposited: 0.2 moles \u00d7 2 = 0.4 moles\n\n3. **Iron (III) (Fe3+)**\n   - Half-reaction: Fe3+ (aq) + 3e\u2212 \u2192 Fe(s)\n   - Given charge: 0.2 moles of electrons\n   - Moles of Fe3+ deposited: 0.2 moles \u00d7 3 = 0.6 moles\n\nNow, we convert moles of each metal to grams using their molar masses:\n- Molar mass of Ag: 107.87 g/mol\n- Molar mass of Zn: 65.38 g/mol\n- Molar mass of Fe: 55.85 g/mol\n\n- Mass of Ag: 0.2 moles \u00d7 107.87 g/mol = 21.574 g\n- Mass of Zn: 0.4 moles \u00d7 65.38 g/mol = 26.152 g\n- Mass of Fe: 0.6 moles \u00d7 55.85 g/mol = 33.51 g\n\nTherefore, the amounts of each metal deposited at the cathode are:\n- Silver: 21.574 g\n- Zinc: 26.152 g\n- Iron: 33.51 g"
+      }
+    },
+    {
+      "qid": "u2_p126_q2",
+      "unit": 2,
+      "targets": [
+        [
+          1.07
+        ]
+      ],
+      "bm25_per_tok": 2.37,
+      "closed": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 6.11,
+        "abstained": false,
+        "out": "The formula for the cell is: Br2(s) + Zn(s) \u2192 Zn2+ (aq) + 2Br\u2212(aq) E0cell = 1.83 V\n\nGiven: E0Zn = 0.76 V\n\nTo find: E0Br2\n\nCalculation: E0Br2 = E0cell - E0Zn = 1.83 V - 0.76 V = 1.07 V\n\nFinal answer: E0Br2 = 1.07 V"
+      },
+      "raw_rag": {
+        "matched": 1,
+        "total": 1,
+        "pass": true,
+        "lat_s": 25.08,
+        "abstained": false,
+        "out": "To calculate the standard reduction potential of bromine (Br2), we need to use the half-cell reaction and the standard reduction potential of zinc (Zn).\n\n1. **Half-cell reaction:**\n   - Anode reaction: Br2(s) \u2192 2Br\u2212(aq) + 2e\u2212\n   - Cathode reaction: Zn(s) + 2e\u2212 \u2192 Zn2+ (aq)\n\n2. **Standard reduction potential of zinc (Zn):**\n   - E0Zn = 0.76 V\n\n3. **Standard reduction potential of bromine (Br2):**\n   - E0Br2 = E0Zn + 2E0Zn\n   - E0Br2 = 0.76 V + 2(0.76 V)\n   - E0Br2 = 0.76 V + 1.52 V\n   - E0Br2 = 2.28 V\n\nTherefore, the standard reduction potential of bromine (Br2) is 2.28 V."
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 1,
+        "pass": false,
+        "lat_s": 15.95,
+        "abstained": false,
+        "out": "To calculate the standard EMF of the given cell, we use the formula:\n\nE0cell = E0Zn + E0Br2\n\nGiven:\nE0Zn = 0.76 V\nE0Br2 = 1.83 V\n\nSubstitute the values:\n\nE0cell = 0.76 V + 1.83 V = 2.59 V\n\nTherefore, the standard EMF of the given cell is 2.59 V."
+      }
+    },
+    {
+      "qid": "u4_p231_q3",
+      "unit": 4,
+      "targets": [
+        [
+          14.5
+        ],
+        [
+          85.5
+        ]
+      ],
+      "bm25_per_tok": 1.8,
+      "closed": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 11.45,
+        "abstained": false,
+        "out": "a. A portion of the polymer chain would be a series of carbon atoms connected by single bonds, with each carbon atom bonded to two chlorine atoms.\n\nb. The molar mass of the polymer can be calculated by multiplying the molar mass of tetrachloroethylene (127.5 g/mol) by the number of tetrachloroethylene units in the polymer chain. If the polymer contains 3.2 \u00d7 10\u00b3 tetrachloroethylene units, the molar mass is 127.5 g/mol \u00d7 3.2 \u00d7 10\u00b3 = 4,120,000 g/mol.\n\nc. To calculate the percentage of C and Cl in the polymer, we need to know the molar mass of the polymer and the molar mass of each carbon and chlorine atom. The percentage of C is (molar mass of C / molar mass of polymer) \u00d7 100%. The percentage of Cl is (molar mass of Cl / molar mass of polymer) \u00d7 100%."
+      },
+      "raw_rag": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 32.35,
+        "abstained": false,
+        "out": "**a. Draw a portion of the polymer chain.**\n\nThe repeating unit of tetrachloroethylene is:\n\\[ \\text{Cl} - \\text{C} - \\text{Cl} - \\text{C} - \\text{Cl} - \\text{C} - \\text{Cl} - \\text{C} - \\text{Cl} - \\text{C} - \\text{Cl} \\]\n\n**b. What is the molar mass of the polymer if it contains 3.2 \u00d7 10\u00b3 tetrachloroethylene?**\n\nThe molar mass of tetrachloroethylene (Cl-CH-Cl-CH-Cl-CH-Cl-CH-Cl-CH-Cl-CH-Cl) is:\n\\[ 35.45 \\, \\text{g/mol} + 12.01 \\, \\text{g/mol} + 35.45 \\, \\text{g/mol} + 12.01 \\, \\text{g/mol} + 35.45 \\, \\text{g/mol} + 12.01 \\, \\text{g/mol} + 35.45 \\, \\text{g/mol} + 12.01 \\, \\text{g/mol} + 35.45 \\, \\text{g/mol} + 12.01 \\, \\text{g/mol} \\]\n\\[ = 242.25 \\, \\text{g/mol} \\]\n\nThe molar mass of the polymer is:\n\\[ 242.25 \\, \\text{g/mol} \\times 3.2 \\times 10^3 = 779,500 \\, \\text{g/mol} \\]\n\n**c. Calculate the percentage of C and Cl in the polymer.**\n\nThe molar mass of carbon (C) is 12.01 g/mol and the molar mass of chlorine (Cl) is 35.45 g/mol.\n\nThe total molar mass of the polymer is 779,500 g/mol.\n\nThe mass of carbon in the polymer is:\n\\[ 779,500 \\, \\text{g/mol} \\times \\frac{12.01 \\, \\text{g/mol}}{242.25 \\, \\text"
+      },
+      "edge_rag": {
+        "matched": 0,
+        "total": 2,
+        "pass": false,
+        "lat_s": 37.05,
+        "abstained": false,
+        "out": "**Part A: Draw a portion of the polymer chain**\n\nThe polymer chain made from tetrachloroethylene (C2Cl4) consists of repeating units of C2Cl4. For a portion of the polymer chain, we can represent it as:\n\n```\nC2Cl4\nC2Cl4\nC2Cl4\n```\n\n**Part B: Molar mass of the polymer**\n\nGiven that the molar mass of tetrachloroethylene (C2Cl4) is 128.5 g/mol, the molar mass of a polymer containing 3.2 \u00d7 10^3 tetrachloroethylene units can be calculated as:\n\n\\[ \\text{Molar mass of polymer} = 3.2 \\times 10^3 \\times 128.5 \\, \\text{g/mol} = 4.104 \\times 10^6 \\, \\text{g/mol} \\]\n\n**Part C: Calculate the percentage of C and Cl in the polymer**\n\nTo find the percentage of C and Cl in the polymer, we need to know the total number of atoms in the polymer. Since each tetrachloroethylene unit contains 2 carbon atoms and 4 chlorine atoms, the total number of atoms in 3.2 \u00d7 10^3 units is:\n\n\\[ \\text{Total number of atoms} = 3.2 \\times 10^3 \\times (2 + 4) = 3.2 \\times 10^3 \\times 6 = 1.92 \\times 10^4 \\]\n\nThe percentage of carbon atoms is:\n\n\\[ \\text{Percentage of C} = \\left( \\frac{2 \\times 3.2 \\times 10^3}{1.92 \\times 10^4} \\right) \\times 100\\% = \\left( \\frac{6.4 \\times 10^3}{1.92 \\times 10^4} \\right) \\times 100\\% = 33.33\\% \\]\n\nThe percentage of chlorine atoms is:\n\n\\[ \\text{Percentage of Cl} = \\left( \\frac{4 \\times 3.2 \\times 10^3}{1.92 \\times 10^4} \\right) \\times 100\\% = \\left( \\"
+      }
+    }
+  ],
+  "oos_records": [
+    {
+      "qid": "oos_01",
+      "bm25_per_tok": 0.81,
+      "prompt_abstain": true,
+      "gated_abstain": true,
+      "lat_s": 6.02,
+      "out": "INSUFFICIENT CONTEXT"
+    },
+    {
+      "qid": "oos_02",
+      "bm25_per_tok": 1.56,
+      "prompt_abstain": true,
+      "gated_abstain": true,
+      "lat_s": 6.93,
+      "out": "INSUFFICIENT CONTEXT"
+    },
+    {
+      "qid": "oos_03",
+      "bm25_per_tok": 0.96,
+      "prompt_abstain": false,
+      "gated_abstain": true,
+      "lat_s": 11.39,
+      "out": "Mitosis and meiosis are both types of cell division in eukaryotic organisms, but they differ in their purpose and the number of daughter cells produced. Mitosis is the process of cell division that results in two genetically identical daughter cells from a single parent cell. It is essential for growth, repair, and asexual reproduction. Meiosis, on the other hand, is the process of cell division that results in four genetically diverse daughter cells from a single parent cell. It is essential for sexual"
+    },
+    {
+      "qid": "oos_04",
+      "bm25_per_tok": 1.58,
+      "prompt_abstain": true,
+      "gated_abstain": true,
+      "lat_s": 11.23,
+      "out": "INSUFFICIENT CONTEXT"
+    },
+    {
+      "qid": "oos_05",
+      "bm25_per_tok": 0.92,
+      "prompt_abstain": false,
+      "gated_abstain": true,
+      "lat_s": 10.24,
+      "out": "The light-dependent reactions of photosynthesis occur in the thylakoid membrane. They involve the absorption of light energy by chlorophyll and other pigments, which is then used to split water molecules into hydrogen and oxygen. The oxygen is released as a byproduct, while the hydrogen is used to reduce NADP+ to NADPH, a crucial electron carrier. This process generates ATP and NADPH, which are essential for the Calvin cycle."
+    },
+    {
+      "qid": "oos_06",
+      "bm25_per_tok": 0.54,
+      "prompt_abstain": false,
+      "gated_abstain": true,
+      "lat_s": 15.4,
+      "out": "To find the eigenvalues and eigenvectors of the 2x2 symmetric matrix [[4, 1], [1, 3]], follow these steps:\n\n1. **Find the eigenvalues:**\n   The characteristic equation for a 2x2 matrix A = [[a, b], [c, d]] is given by:\n   \\[\n   \\det(A - \\lambda I) = 0\n   \\]\n   For the matrix [[4, 1], [1"
+    },
+    {
+      "qid": "oos_07",
+      "bm25_per_tok": 0.86,
+      "prompt_abstain": true,
+      "gated_abstain": true,
+      "lat_s": 4.8,
+      "out": "INSUFFICIENT CONTEXT"
+    },
+    {
+      "qid": "oos_08",
+      "bm25_per_tok": 0.82,
+      "prompt_abstain": false,
+      "gated_abstain": true,
+      "lat_s": 9.04,
+      "out": "Messenger RNA (mRNA) carries the genetic code from the nucleus to the ribosomes, where it is used to synthesize proteins. The ribosome reads the mRNA sequence and assembles amino acids in the correct order to form a polypeptide chain. The process involves the ribosome adding amino acids to the growing polypeptide chain according to the mRNA sequence, and the mRNA is degraded after the protein is synthesized."
+    },
+    {
+      "qid": "oos_09",
+      "bm25_per_tok": 0.98,
+      "prompt_abstain": false,
+      "gated_abstain": true,
+      "lat_s": 9.99,
+      "out": "The formula for the period \\( T \\) of a simple pendulum is given by:\n\n\\[ T = 2\\pi \\sqrt{\\frac{L}{g}} \\]\n\nwhere \\( L \\) is the length of the pendulum and \\( g \\) is the acceleration due to gravity.\n\nSubstituting the given length \\( L = 1.2 \\) meters and the standard value of \\( g = 9.8 \\) m/s\u00b2:\n\n\\[ T = 2\\"
+    },
+    {
+      "qid": "oos_10",
+      "bm25_per_tok": 1.0,
+      "prompt_abstain": true,
+      "gated_abstain": true,
+      "lat_s": 8.68,
+      "out": "INSUFFICIENT CONTEXT"
+    }
+  ]
+}

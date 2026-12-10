@@ -1,0 +1,44 @@
+{
+  "retrieval": [
+    {
+      "system": "E: Fixed Hybrid (a=0.65)",
+      "window": "[p-2, p+0]",
+      "r1": 27.3,
+      "r3": 54.5,
+      "r5": 72.7,
+      "mrr": 0.436
+    },
+    {
+      "system": "F: Adaptive Router (a=0.80/0.45)",
+      "window": "[p-2, p+0]",
+      "r1": 33.3,
+      "r3": 54.5,
+      "r5": 69.7,
+      "mrr": 0.466
+    },
+    {
+      "system": "E: Fixed Hybrid (a=0.65)",
+      "window": "[p-3, p+1]",
+      "r1": 51.5,
+      "r3": 78.8,
+      "r5": 87.9,
+      "mrr": 0.653
+    },
+    {
+      "system": "F: Adaptive Router (a=0.80/0.45)",
+      "window": "[p-3, p+1]",
+      "r1": 57.6,
+      "r3": 72.7,
+      "r5": 84.8,
+      "mrr": 0.677
+    }
+  ],
+  "systems_profile": {
+    "n_benchmark_queries": 1000,
+    "p50_latency_ms": 0.9,
+    "p95_latency_ms": 4.14,
+    "mean_latency_ms": 1.42,
+    "serialized_index_kb": 1163.2,
+    "process_ram_mb": 54.6
+  }
+}

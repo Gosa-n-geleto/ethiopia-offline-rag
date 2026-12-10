@@ -1,0 +1,12 @@
+{
+  "in_scope_n": 70,
+  "out_of_scope_n": 131,
+  "auroc_raw_bm25": 0.99,
+  "auroc_dense_lsa": 0.855,
+  "auroc_unnormalized_hybrid": 0.993,
+  "in_scope_mean_conf": 2.396,
+  "out_of_scope_mean_conf": 0.538,
+  "optimal_threshold_tau": 0.94,
+  "in_scope_answered_pct": 91.4,
+  "out_of_scope_abstained_pct": 99.2
+}

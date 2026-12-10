@@ -1,0 +1,73 @@
+{
+  "abstention": {
+    "n_in_scope_stem": 225,
+    "n_oos_english": 65,
+    "n_oos_ict": 19,
+    "mean_conf_stem": 0.853,
+    "mean_conf_english": 0.441,
+    "mean_conf_ict": 0.452,
+    "auroc_combined": 0.9053,
+    "auroc_vs_english": 0.9091,
+    "auroc_vs_ict": 0.8922,
+    "best_tau": 0.5519,
+    "in_scope_accept_pct": 83.1,
+    "oos_abstain_pct": 89.3
+  },
+  "scaling": [
+    {
+      "tier": "1 Book (G12 Chem)",
+      "n_books": 1,
+      "pages": 298,
+      "chunks": 637,
+      "build_s": 0.385,
+      "index_mb": 7.92,
+      "rss_mb": 207.7,
+      "p50_ms": 5.05,
+      "p95_ms": 8.56
+    },
+    {
+      "tier": "2 Books (G12 Chem+Phys)",
+      "n_books": 2,
+      "pages": 484,
+      "chunks": 1080,
+      "build_s": 0.824,
+      "index_mb": 20.24,
+      "rss_mb": 224.8,
+      "p50_ms": 6.32,
+      "p95_ms": 10.69
+    },
+    {
+      "tier": "4 Books (All G12 NatSci)",
+      "n_books": 4,
+      "pages": 1228,
+      "chunks": 2628,
+      "build_s": 1.928,
+      "index_mb": 60.25,
+      "rss_mb": 273.6,
+      "p50_ms": 13.2,
+      "p95_ms": 16.84
+    },
+    {
+      "tier": "6 Books (+G11 Chem+Phys)",
+      "n_books": 6,
+      "pages": 1908,
+      "chunks": 4108,
+      "build_s": 2.498,
+      "index_mb": 94.12,
+      "rss_mb": 320.5,
+      "p50_ms": 22.07,
+      "p95_ms": 30.79
+    },
+    {
+      "tier": "8 Books (+G9 Bio+Math)",
+      "n_books": 8,
+      "pages": 2454,
+      "chunks": 5263,
+      "build_s": 3.195,
+      "index_mb": 120.56,
+      "rss_mb": 358.2,
+      "p50_ms": 30.71,
+      "p95_ms": 43.22
+    }
+  ]
+}

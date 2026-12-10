@@ -1,0 +1,67 @@
+{
+  "bm25_build_ms": 19.8,
+  "dense_lsa_build_ms": 5146.2,
+  "vocab_size": 3540,
+  "results": [
+    {
+      "system": "C: Flat Chem-BM25",
+      "window": "[p-2, p+0]",
+      "recall_at_1": 33.3,
+      "recall_at_3": 51.5,
+      "recall_at_5": 63.6,
+      "mrr": 0.446,
+      "avg_query_ms": 1.29,
+      "ram_mb": 54.8
+    },
+    {
+      "system": "D: Section Chem-BM25",
+      "window": "[p-2, p+0]",
+      "recall_at_1": 33.3,
+      "recall_at_3": 51.5,
+      "recall_at_5": 63.6,
+      "mrr": 0.449,
+      "avg_query_ms": 1.49,
+      "ram_mb": 54.8
+    },
+    {
+      "system": "E: Hybrid (Sec-BM25 + LSA)",
+      "window": "[p-2, p+0]",
+      "recall_at_1": 27.3,
+      "recall_at_3": 54.5,
+      "recall_at_5": 72.7,
+      "mrr": 0.436,
+      "avg_query_ms": 1.82,
+      "ram_mb": 54.9
+    },
+    {
+      "system": "C: Flat Chem-BM25",
+      "window": "[p-3, p+1]",
+      "recall_at_1": 48.5,
+      "recall_at_3": 69.7,
+      "recall_at_5": 84.8,
+      "mrr": 0.622,
+      "avg_query_ms": 2.25,
+      "ram_mb": 54.9
+    },
+    {
+      "system": "D: Section Chem-BM25",
+      "window": "[p-3, p+1]",
+      "recall_at_1": 51.5,
+      "recall_at_3": 69.7,
+      "recall_at_5": 87.9,
+      "mrr": 0.645,
+      "avg_query_ms": 2.25,
+      "ram_mb": 54.9
+    },
+    {
+      "system": "E: Hybrid (Sec-BM25 + LSA)",
+      "window": "[p-3, p+1]",
+      "recall_at_1": 51.5,
+      "recall_at_3": 78.8,
+      "recall_at_5": 87.9,
+      "mrr": 0.653,
+      "avg_query_ms": 2.62,
+      "ram_mb": 54.9
+    }
+  ]
+}

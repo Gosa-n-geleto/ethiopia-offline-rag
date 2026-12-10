@@ -1,0 +1,32 @@
+% Auto-generated empirical tables for Offline Equation-Aware RAG
+\begin{table}[t]
+\centering
+\caption{Retrieval performance on Ethiopian Grade 12 Chemistry (Units 1--2, $n=33$ section-linked questions, worked-example window $[p-3, p+1]$).}
+\begin{tabular}{lcccc}
+\hline
+System Variant & R@1 (\%) & R@3 (\%) & R@5 (\%) & MRR \\
+\hline
+C: Flat Chem-BM25 & 48.5 & 69.7 & 84.8 & 0.622 \\
+D: Section Chem-BM25 & 51.5 & 69.7 & 87.9 & 0.645 \\
+E: Hybrid (Sec-BM25 + LSA) & 51.5 & 78.8 & 87.9 & 0.653 \\
+F: Adaptive Router (a=0.80/0.45) & \textbf{57.6} & 72.7 & 84.8 & \textbf{0.677} \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Out-of-scope abstention ($n=70$ in-scope vs. $n=131$ Units 4--5 queries) and edge resource footprint (1,000-query benchmark).}
+\begin{tabular}{lc}
+\hline
+Metric & Value \\
+\hline
+Unnormalized Hybrid Abstention AUROC & 0.993 \\
+Dense-Only LSA Abstention AUROC & 0.855 \\
+Out-of-Scope Abstention Rate ($\tau=0.94$) & 99.2\% \\
+In-Scope Coverage Rate ($\tau=0.94$) & 91.4\% \\
+Median / p95 Query Latency (CPU) & 0.90 ms / 4.14 ms \\
+Serialized Index Size / Process RAM & 1163.2 KB / 54.6 MB \\
+\hline
+\end{tabular}
+\end{table}

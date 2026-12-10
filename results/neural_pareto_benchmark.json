@@ -1,0 +1,107 @@
+{
+  "edge_ram_mb": 336.3,
+  "neural_ram_mb": 4395.0,
+  "neural_index_build_s": 66.7,
+  "results": [
+    {
+      "mode": "fixed",
+      "system": "A: Raw PDF + Std BM25",
+      "r1": 26.2,
+      "r3": 55.0,
+      "r5": 65.0,
+      "mrr": 0.403,
+      "ram_mb": 336.3,
+      "p50_ms": 5.01
+    },
+    {
+      "mode": "fixed",
+      "system": "N1: Raw PDF + Neural MiniLM",
+      "r1": 37.5,
+      "r3": 58.8,
+      "r5": 70.0,
+      "mrr": 0.476,
+      "ram_mb": 4395.0,
+      "p50_ms": 23.45
+    },
+    {
+      "mode": "fixed",
+      "system": "N2: Two-Pass + Neural MiniLM",
+      "r1": 40.0,
+      "r3": 56.2,
+      "r5": 72.5,
+      "mrr": 0.506,
+      "ram_mb": 4395.0,
+      "p50_ms": 23.45
+    },
+    {
+      "mode": "fixed",
+      "system": "I: Edge Unit-Routed RRF (Ours)",
+      "r1": 31.2,
+      "r3": 61.3,
+      "r5": 72.5,
+      "mrr": 0.471,
+      "ram_mb": 336.3,
+      "p50_ms": 5.01
+    },
+    {
+      "mode": "fixed",
+      "system": "K: Neuro-Symbolic RRF (Ours+MiniLM)",
+      "r1": 40.0,
+      "r3": 67.5,
+      "r5": 76.2,
+      "mrr": 0.54,
+      "ram_mb": 4395.0,
+      "p50_ms": 28.46
+    },
+    {
+      "mode": "span",
+      "system": "A: Raw PDF + Std BM25",
+      "r1": 35.0,
+      "r3": 62.5,
+      "r5": 75.0,
+      "mrr": 0.499,
+      "ram_mb": 336.3,
+      "p50_ms": 5.01
+    },
+    {
+      "mode": "span",
+      "system": "N1: Raw PDF + Neural MiniLM",
+      "r1": 48.8,
+      "r3": 72.5,
+      "r5": 81.2,
+      "mrr": 0.605,
+      "ram_mb": 4395.0,
+      "p50_ms": 23.45
+    },
+    {
+      "mode": "span",
+      "system": "N2: Two-Pass + Neural MiniLM",
+      "r1": 51.2,
+      "r3": 70.0,
+      "r5": 81.2,
+      "mrr": 0.624,
+      "ram_mb": 4395.0,
+      "p50_ms": 23.45
+    },
+    {
+      "mode": "span",
+      "system": "I: Edge Unit-Routed RRF (Ours)",
+      "r1": 37.5,
+      "r3": 65.0,
+      "r5": 83.8,
+      "mrr": 0.543,
+      "ram_mb": 336.3,
+      "p50_ms": 5.01
+    },
+    {
+      "mode": "span",
+      "system": "K: Neuro-Symbolic RRF (Ours+MiniLM)",
+      "r1": 48.8,
+      "r3": 77.5,
+      "r5": 87.5,
+      "mrr": 0.638,
+      "ram_mb": 4395.0,
+      "p50_ms": 28.46
+    }
+  ]
+}

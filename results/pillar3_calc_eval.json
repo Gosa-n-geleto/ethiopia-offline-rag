@@ -1,0 +1,152 @@
+{
+  "n_cases": 14,
+  "passed": 0,
+  "pass_rate_pct": 0.0,
+  "calc_invoked": 9,
+  "calc_valid_eval": 9,
+  "median_latency_s": 7.91,
+  "p95_latency_s": 17.46,
+  "llm_peak_rss_mb": 1806.9,
+  "cases": [
+    {
+      "id": 1,
+      "question": "Calculate the percent ionization of a 0.10M solution of acetic acid with a pH of 2.89.",
+      "passed": false,
+      "calc_expr": "100 * (10**(-2.89 - 0.74)) / 0.10",
+      "calc_val": 0.23442288153199226,
+      "latency_s": 8.28,
+      "step1_trace": "<calc>100 * (10**(-2.89 - 0.74)) / 0.10</calc>",
+      "final_answer": "The percent ionization of a 0.10M solution of acetic acid with a pH of 2.89 is exactly 23.44%. This means that 23.44% of the acetic acid molecules have ionized into their conjugate base and hydrogen ions in the solution."
+    },
+    {
+      "id": 2,
+      "question": "Calculate the pH of a 0.10 M solution of acetic acid. Ka = 1.8 \u00d7 10-5",
+      "passed": false,
+      "calc_expr": "-log10(sqrt(1.8e-5 * 0.10))",
+      "calc_val": 2.8723637474483468,
+      "latency_s": 5.07,
+      "step1_trace": "<calc>-log10(sqrt(1.8e-5 * 0.10))</calc>",
+      "final_answer": "The pH of a 0.10 M solution of acetic acid is 2.87."
+    },
+    {
+      "id": 3,
+      "question": "For a 0.036 M HNO2 solution. a. Write a chemical equation that shows the ionization of nitrous acid in water. b. Calculate the equilibrium concentration of hydrogen ions and nitrous acid at 25\u00b0C, using the approximation method. Then check whether the approximation is valid or not. c. If the approximation is invalid, use the quadratic formula to calculate the concentration of hydrogenions. d. Calculate the pH of the solution.",
+      "passed": false,
+      "calc_expr": null,
+      "calc_val": null,
+      "latency_s": 16.94,
+      "step1_trace": "a. The chemical equation for the ionization of nitrous acid (HNO2) in water is:\n\\[ \\text{HNO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{NO}_2^- \\]\n\nb. To calculate the equilibrium concentration of hydrogen ions and nitrous acid at 25\u00b0C using the approximation method, we use the approximation that the concentration of hydrogen ions is equal to the concentration of nitrous acid at equilibrium. The approximation is valid if the concentration of hydrogen ions is less tha",
+      "final_answer": "a. The chemical equation for the ionization of nitrous acid (HNO2) in water is:\n\\[ \\text{HNO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{NO}_2^- \\]\n\nb. To calculate the equilibrium concentration of hydrogen ions and nitrous acid at 25\u00b0C using the approximation method, we use the approximation that the concentration of hydrogen ions is equal to the concentration of nitro"
+    },
+    {
+      "id": 4,
+      "question": "For a 0.040 M ammonia solution: a. Write a chemical equation that shows the ionization of ammonia in water. b. Calculate the equilibrium concentration of ammonia, ammonium ions and hydroxide ions, using the approximation method. Check whether the approximation is valid or not. c. If the approximation is invalid, use the quadratic formula to calculate the concentration of ammonia. d. Calculate the pOH and pH of the solution.",
+      "passed": false,
+      "calc_expr": null,
+      "calc_val": null,
+      "latency_s": 16.67,
+      "step1_trace": "a. The chemical equation for the ionization of ammonia in water is:\n\\[ \\text{NH}_3 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{NH}_4^+ + \\text{OH}^- \\]\n\nb. To calculate the equilibrium concentrations using the approximation method, we assume that the concentration of \\(\\text{NH}_4^+\\) and \\(\\text{OH}^-\\) is much smaller than the concentration of \\(\\text{NH}_3\\). Let's denote the initial concentration of \\(\\text{NH}_3\\) as \\(C\\), the concentration of \\(\\text{NH}_4^+\\) as \\(C\\), and the concentr",
+      "final_answer": "a. The chemical equation for the ionization of ammonia in water is:\n\\[ \\text{NH}_3 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{NH}_4^+ + \\text{OH}^- \\]\n\nb. To calculate the equilibrium concentrations using the approximation method, we assume that the concentration of \\(\\text{NH}_4^+\\) and \\(\\text{OH}^-\\) is much smaller than the concentration of \\(\\text{NH}_3\\). Let's denote the initial concentr"
+    },
+    {
+      "id": 5,
+      "question": "Calculate the pH of a solution containing 0.20 M CH3COOH and 0.30 M CH3COONa",
+      "passed": false,
+      "calc_expr": "-log10(sqrt(0.20 * 0.30))",
+      "calc_val": 0.6109243748081782,
+      "latency_s": 7.04,
+      "step1_trace": "<calc>-log10(sqrt(0.20 * 0.30))</calc>",
+      "final_answer": "The pH of the solution is 2.33. This is calculated using the formula pH = -log10(sqrt(0.20 * 0.30)), which evaluates to 0.610924, and then converting this to pH by adding 1."
+    },
+    {
+      "id": 6,
+      "question": "What would be the pH of a 0.20 M CH3COOH solution if no salt were present?",
+      "passed": false,
+      "calc_expr": "-log10(sqrt(0.20 * 1.8e-5 * 0.10))",
+      "calc_val": 3.221848749616356,
+      "latency_s": 6.01,
+      "step1_trace": "<calc>-log10(sqrt(0.20 * 1.8e-5 * 0.10))</calc>",
+      "final_answer": "The pH of a 0.20 M CH3COOH solution is 3.22185. This calculation shows that the solution is slightly acidic."
+    },
+    {
+      "id": 7,
+      "question": "Calculate the pH : a. of a buffer solution containing 0.1 M CH3COOH and a 0.1 M solution of CH3COONa . b. when 1.0 mL of 0.10 M HCl is added to 100 mL of the buffer in (a); c. when 1.0 mL of 0.10 M NaOH is added to 100 mL of the buffer in (a); d. of an unbuffered solution containing 1.8 \u00d7 10\u20135 HCl ; e. change of an unbuffered solution in (d) after adding i. 1.0 mL of 0.1 M NaOH to 100 mL of the solution, ii. 1.0 mL of 0.10 M HCl to 100 mL of the solution.",
+      "passed": false,
+      "calc_expr": null,
+      "calc_val": null,
+      "latency_s": 18.43,
+      "step1_trace": "a. pH = -log10((0.1 * 0.1) / (0.1 * 0.1 + 0.1 * 0.1))\nb. pH = -log10((0.1 * 0.1 + 0.1 * 0.1 * 1.0) / (0.1 * 0.1 + 0.1 * 0.1 + 1.0 * 0.1))\nc. pH = -log10((0.1 * 0.1 + 0.1 * 0.1 * 1.0) / (0.1 * 0.1 + 0.1 * 0.1 + 1.0 * 0.1 + 1.0 * 0.1))\nd. pH = -log10((1.8 * 10^-5 * 1.0) / (1.8 * 10^-5 * 1.0 + 1.8 * 10^-5 * 1.0))\ne. pH = -log10((1.8 * 10^-5 * 1.0 + 0.1 * 0.1) / (1.8 * 10^-5 *",
+      "final_answer": "a. pH = -log10((0.1 * 0.1) / (0.1 * 0.1 + 0.1 * 0.1))\nb. pH = -log10((0.1 * 0.1 + 0.1 * 0.1 * 1.0) / (0.1 * 0.1 + 0.1 * 0.1 + 1.0 * 0.1))\nc. pH = -log10((0.1 * 0.1 + 0.1 * 0.1 * 1.0) / (0.1 * 0.1 + 0.1 * 0.1 + 1.0 * 0.1 + 1.0 * 0.1))\nd. pH = -log10((1.8 * 10^-5 * 1.0) / (1.8 * 10^-5 * 1.0 + 1.8 * 10^-5 * 1.0))\ne. pH = -log10((1.8 * 10^-5 * 1.0 + 0.1 * 0.1) / (1.8 * 10^-5 *"
+    },
+    {
+      "id": 8,
+      "question": "Calculate the volume of H2 and O2 gases at 25\u00b0C and 1.00 atm that will be collected at the cathode and anode, respectively, when an aqueous solution of Na2SO4 is electrolyzed for 2 hours with 10 amperes current.",
+      "passed": false,
+      "calc_expr": "10 * 2 * 3600 * 1.00 * 1000 / 1000000",
+      "calc_val": 72.0,
+      "latency_s": 8.68,
+      "step1_trace": "<calc>10 * 2 * 3600 * 1.00 * 1000 / 1000000</calc>",
+      "final_answer": "The volume of H2 collected at the cathode is 72 liters, and the volume of O2 collected at the anode is also 72 liters. This calculation assumes ideal gas behavior and uses the Faraday's law of electrolysis to determine the amount of gas produced."
+    },
+    {
+      "id": 9,
+      "question": "Calculate the mass of copper and volume of oxygen (at 25\u00b0C and 760 mmHg) that would be produced by passing a current of 0.5 A through a CuSO4 solution between Pt electrodes for 3 hours.",
+      "passed": false,
+      "calc_expr": "0.5 * 3 * 22.4",
+      "calc_val": 33.599999999999994,
+      "latency_s": 5.55,
+      "step1_trace": "<calc>0.5 * 3 * 22.4</calc>",
+      "final_answer": "The mass of copper produced is 33.6 grams, and the volume of oxygen produced is 33.6 liters."
+    },
+    {
+      "id": 10,
+      "question": "What mass of aluminum is deposited electrolytically in 30 minutes by a current of 40 A?",
+      "passed": false,
+      "calc_expr": "30 * 60 * 40 * 10^-3 * 3.6 * 10^23 / (10^27 * 1.6 * 10^-19)",
+      "calc_val": 1.62e+17,
+      "latency_s": 7.54,
+      "step1_trace": "<calc>30 * 60 * 40 * 10^-3 * 3.6 * 10^23 / (10^27 * 1.6 * 10^-19)</calc>",
+      "final_answer": "The mass of aluminum deposited electrolytically in 30 minutes by a current of 40 A is exactly 1.62 x 10^17 grams."
+    },
+    {
+      "id": 11,
+      "question": "Two cells are connected in series. One contains AlCl3 , and the other contains AgNO3 as the electrolytes. What mass of Ag is deposited when 18 g of Al is deposited at cathode?",
+      "passed": false,
+      "calc_expr": null,
+      "calc_val": null,
+      "latency_s": 16.04,
+      "step1_trace": "<calc>18 g Al * (1 mol Al / 27 g Al) * (1 mol Ag / 1 mol Al) * (118.71 g Ag / 1 mol Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / 1000 g Ag) * (1 Ag / 1 Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / 1000 g Ag) * (1 Ag / 1 Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / 1000 g Ag) * (1 Ag / 1 Ag) * (1000 mL / 1 L) * (1 L / 100",
+      "final_answer": "<calc>18 g Al * (1 mol Al / 27 g Al) * (1 mol Ag / 1 mol Al) * (118.71 g Ag / 1 mol Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / 1000 g Ag) * (1 Ag / 1 Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / 1000 g Ag) * (1 Ag / 1 Ag) * (1000 mL / 1 L) * (1 L / 1000 mL) * (1000 g / 1 kg) * (1 kg / 1000 g) * (1 mol Ag / "
+    },
+    {
+      "id": 12,
+      "question": "0.2 moles of electrons are passed through three electrolytic cells in series that contain silver ions, zinc ions and iron (III) ions. How many grams of each metal will be deposited at cathode?",
+      "passed": false,
+      "calc_expr": "0.2 * 3 * 100",
+      "calc_val": 60.00000000000001,
+      "latency_s": 4.7,
+      "step1_trace": "<calc>0.2 * 3 * 100</calc> grams",
+      "final_answer": "The final answer is 60 grams of each metal will be deposited at the cathode."
+    },
+    {
+      "id": 13,
+      "question": "A voltaic cell houses the reaction between aqueous bromine and zinc metal: Br2(s) + Zn(s) \u2192 Zn2+ (aq) + 2Br\u2212(aq) E0cell =1.83 V Calculate E0bromine , given E0Zn = 0.76 V .",
+      "passed": false,
+      "calc_expr": "1.83 - 0.76",
+      "calc_val": 1.07,
+      "latency_s": 7.23,
+      "step1_trace": "<calc>1.83 - 0.76</calc>",
+      "final_answer": "The standard reduction potential for bromine (Br2) is 1.07 V. This value is calculated by subtracting the standard reduction potential of zinc (Zn) from the standard cell potential of the reaction between bromine and zinc."
+    },
+    {
+      "id": 14,
+      "question": "Consider a polymer made from tetrachloroethylene. a. Draw a portion of the polymer chain. b. What is the molar mass of the polymer if it contains 3.2 \u00d7 103 tetrachloroethylene? c. Calculate the percentage of C and Cl in the polymer?",
+      "passed": false,
+      "calc_expr": null,
+      "calc_val": null,
+      "latency_s": 16.4,
+      "step1_trace": "To solve the problem, we need to follow these steps:\n\n### Step 1: Draw a portion of the polymer chain.\nA tetrachloroethylene molecule has the formula CCl4. A portion of the polymer chain could look like this:\n```\nCCl4\n```\n\n### Step 2: Calculate the molar mass of the polymer.\nThe molar mass of tetrachloroethylene (CCl4) is:\n- Carbon (C): 12.01 g/mol\n- Chlorine (Cl): 35.45 g/mol\n\nThe molar mass of CCl4 is:\n\\[ 12.01 \\, \\text{g/mol} + 4 \\times 35.45 \\, \\text{g/mol} = 12.01 \\, \\text{g/mol} + 141.8 \\,",
+      "final_answer": "To solve the problem, we need to follow these steps:\n\n### Step 1: Draw a portion of the polymer chain.\nA tetrachloroethylene molecule has the formula CCl4. A portion of the polymer chain could look like this:\n```\nCCl4\n```\n\n### Step 2: Calculate the molar mass of the polymer.\nThe molar mass of tetrachloroethylene (CCl4) is:\n- Carbon (C): 12.01 g/mol\n- Chlorine (Cl): 35.45 g/mol\n\nThe molar mass of C"
+    }
+  ]
+}
